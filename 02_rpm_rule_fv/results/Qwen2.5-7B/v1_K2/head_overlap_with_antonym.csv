@@ -1,0 +1,5 @@
+,constant,progression,distribute_three,copy
+constant,1.0,0.25,0.25,0.25
+progression,0.25,1.0,0.25,0.1111111111111111
+distribute_three,0.25,0.25,1.0,0.1111111111111111
+copy,0.25,0.1111111111111111,0.1111111111111111,1.0

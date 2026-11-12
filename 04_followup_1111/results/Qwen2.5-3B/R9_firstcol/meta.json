@@ -1,0 +1,16 @@
+{
+ "args": {
+  "model": "/data/cogreason/models/Qwen2.5-3B",
+  "v1": "/data/cogreason/results/02_rpm_rule_fv/Qwen2.5-3B/v1_K2",
+  "eb": "/data/cogreason/results/04_followup_1111/Qwen2.5-3B/EB_missing",
+  "out": "/data/cogreason/results/04_followup_1111/Qwen2.5-3B/R9_firstcol",
+  "seed": 3300,
+  "n": 200
+ },
+ "model": "Qwen2.5-3B",
+ "L_star": 25,
+ "norm_dist3": 35.798954010009766,
+ "layer_perm3": 25,
+ "gpu": "4",
+ "elapsed_s": 26.55275297164917
+}

@@ -1,0 +1,118 @@
+{
+ "args": {
+  "model": "/data/cogreason/models/Qwen2.5-7B",
+  "out": "/data/cogreason/results/04_followup_1111/Qwen2.5-7B/EG_named_sf",
+  "fmt": "named_sf",
+  "mode": "simple",
+  "K": 2,
+  "tasks": "const@size,const@color,const@shape,dist3@size,dist3@color,dist3@shape,prog+1@size,prog+1@color,prog-1@size,prog-1@color",
+  "n_train": 200,
+  "n_valid": 120,
+  "n_test": 200,
+  "n_multi_test": 100,
+  "n_mean": 100,
+  "n_cie": 40,
+  "n_layer": 60,
+  "k": 10,
+  "cie": "exact",
+  "also_atp": false,
+  "min_acc": 0.3,
+  "alphas": "1",
+  "seed": 0,
+  "swap_fmt": "",
+  "state_from": "",
+  "reuse": "",
+  "no_cue_test": false,
+  "skip_selfcheck": false
+ },
+ "shapes": [
+  "circle",
+  "square",
+  "triangle",
+  "star",
+  "heart",
+  "diamond",
+  "cross"
+ ],
+ "cands": [
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  12671,
+  9334,
+  21495,
+  6774,
+  4746,
+  22205,
+  5312
+ ],
+ "example": {
+  "const@size": {
+   "full": "(shape circle, size 9, color 3) (shape circle, size 9, color 3) (shape circle, size 9, color 3)\n(shape circle, size 3, color 3) (shape circle, size 3, color 3) (shape circle, size 3, color 3)\n(shape circle, size 4, color 3) (shape circle, size 4, color 3) (shape circle, size 4, color 3)\n\n(shape diamond, size 3, color 5) (shape diamond, size 3, color 5) (shape diamond, size 3, color 5)\n(shape diamond, size 9, color 5) (shape diamond, size 9, color 5) (shape diamond, size 9, color 5)\n(shape diamond, size 2, color 5) (shape diamond, size 2, color 5) (shape diamond, size 2, color 5)\n\n(shape square, size 9, color 7) (shape square, size 9, color 7) (shape square, size 9, color 7)\n(shape square, size 2, color 7) (shape square, size 2, color 7) (shape square, size 2, color 7)\n(shape square, size 5, color 7) (shape square, size 5, color 7) (shape square, size ",
+   "corrupted": "(shape circle, size 9, color 3) (shape circle, size 9, color 3) (shape circle, size 3, color 3)\n(shape circle, size 3, color 3) (shape circle, size 3, color 3) (shape circle, size 2, color 3)\n(shape circle, size 4, color 3) (shape circle, size 4, color 3) (shape circle, size 9, color 3)\n\n(shape diamond, size 3, color 5) (shape diamond, size 3, color 5) (shape diamond, size 2, color 5)\n(shape diamond, size 9, color 5) (shape diamond, size 9, color 5) (shape diamond, size 4, color 5)\n(shape diamond, size 2, color 5) (shape diamond, size 2, color 5) (shape diamond, size 9, color 5)\n\n(shape square, size 9, color 7) (shape square, size 9, color 7) (shape square, size 3, color 7)\n(shape square, size 2, color 7) (shape square, size 2, color 7) (shape square, size 9, color 7)\n(shape square, size 5, color 7) (shape square, size 5, color 7) (shape square, size ",
+   "zero": "(shape square, size 5, color 7) (shape square, size 5, color 7) (shape square, size ",
+   "answer_tok": "5"
+  },
+  "const@color": {
+   "full": "(shape diamond, size 8, color 6) (shape diamond, size 8, color 6) (shape diamond, size 8, color 6)\n(shape diamond, size 8, color 7) (shape diamond, size 8, color 7) (shape diamond, size 8, color 7)\n(shape diamond, size 8, color 1) (shape diamond, size 8, color 1) (shape diamond, size 8, color 1)\n\n(shape triangle, size 4, color 4) (shape triangle, size 4, color 4) (shape triangle, size 4, color 4)\n(shape triangle, size 4, color 5) (shape triangle, size 4, color 5) (shape triangle, size 4, color 5)\n(shape triangle, size 4, color 7) (shape triangle, size 4, color 7) (shape triangle, size 4, color 7)\n\n(shape cross, size 9, color 9) (shape cross, size 9, color 9) (shape cross, size 9, color 9)\n(shape cross, size 9, color 2) (shape cross, size 9, color 2) (shape cross, size 9, color 2)\n(shape cross, size 9, color 6) (shape cross, size 9, color 6) (shape cross, size 9, color ",
+   "corrupted": "(shape diamond, size 8, color 6) (shape diamond, size 8, color 6) (shape diamond, size 8, color 1)\n(shape diamond, size 8, color 7) (shape diamond, size 8, color 7) (shape diamond, size 8, color 4)\n(shape diamond, size 8, color 1) (shape diamond, size 8, color 1) (shape diamond, size 8, color 7)\n\n(shape triangle, size 4, color 4) (shape triangle, size 4, color 4) (shape triangle, size 4, color 7)\n(shape triangle, size 4, color 5) (shape triangle, size 4, color 5) (shape triangle, size 4, color 2)\n(shape triangle, size 4, color 7) (shape triangle, size 4, color 7) (shape triangle, size 4, color 5)\n\n(shape cross, size 9, color 9) (shape cross, size 9, color 9) (shape cross, size 9, color 6)\n(shape cross, size 9, color 2) (shape cross, size 9, color 2) (shape cross, size 9, color 9)\n(shape cross, size 9, color 6) (shape cross, size 9, color 6) (shape cross, size 9, color ",
+   "zero": "(shape cross, size 9, color 6) (shape cross, size 9, color 6) (shape cross, size 9, color ",
+   "answer_tok": "6"
+  },
+  "const@shape": {
+   "full": "(shape circle, size 5, color 1) (shape circle, size 5, color 1) (shape circle, size 5, color 1)\n(shape diamond, size 5, color 1) (shape diamond, size 5, color 1) (shape diamond, size 5, color 1)\n(shape cross, size 5, color 1) (shape cross, size 5, color 1) (shape cross, size 5, color 1)\n\n(shape heart, size 5, color 8) (shape heart, size 5, color 8) (shape heart, size 5, color 8)\n(shape square, size 5, color 8) (shape square, size 5, color 8) (shape square, size 5, color 8)\n(shape star, size 5, color 8) (shape star, size 5, color 8) (shape star, size 5, color 8)\n\n(shape diamond, size 4, color 2) (shape diamond, size 4, color 2) (shape diamond, size 4, color 2)\n(shape cross, size 4, color 2) (shape cross, size 4, color 2) (shape cross, size 4, color 2)\n(shape triangle, size 4, color 2) (shape triangle, size 4, color 2) (shape",
+   "corrupted": "(shape circle, size 5, color 1) (shape circle, size 5, color 1) (shape heart, size 5, color 1)\n(shape diamond, size 5, color 1) (shape diamond, size 5, color 1) (shape cross, size 5, color 1)\n(shape cross, size 5, color 1) (shape cross, size 5, color 1) (shape circle, size 5, color 1)\n\n(shape heart, size 5, color 8) (shape heart, size 5, color 8) (shape diamond, size 5, color 8)\n(shape square, size 5, color 8) (shape square, size 5, color 8) (shape cross, size 5, color 8)\n(shape star, size 5, color 8) (shape star, size 5, color 8) (shape diamond, size 5, color 8)\n\n(shape diamond, size 4, color 2) (shape diamond, size 4, color 2) (shape star, size 4, color 2)\n(shape cross, size 4, color 2) (shape cross, size 4, color 2) (shape square, size 4, color 2)\n(shape triangle, size 4, color 2) (shape triangle, size 4, color 2) (shape",
+   "zero": "(shape triangle, size 4, color 2) (shape triangle, size 4, color 2) (shape",
+   "answer_tok": " triangle"
+  },
+  "dist3@size": {
+   "full": "(shape circle, size 4, color 2) (shape circle, size 1, color 2) (shape circle, size 6, color 2)\n(shape circle, size 1, color 2) (shape circle, size 6, color 2) (shape circle, size 4, color 2)\n(shape circle, size 6, color 2) (shape circle, size 4, color 2) (shape circle, size 1, color 2)\n\n(shape heart, size 8, color 8) (shape heart, size 7, color 8) (shape heart, size 5, color 8)\n(shape heart, size 7, color 8) (shape heart, size 5, color 8) (shape heart, size 8, color 8)\n(shape heart, size 5, color 8) (shape heart, size 8, color 8) (shape heart, size 7, color 8)\n\n(shape heart, size 2, color 9) (shape heart, size 8, color 9) (shape heart, size 7, color 9)\n(shape heart, size 7, color 9) (shape heart, size 2, color 9) (shape heart, size 8, color 9)\n(shape heart, size 8, color 9) (shape heart, size 7, color 9) (shape heart, size ",
+   "corrupted": "(shape circle, size 4, color 2) (shape circle, size 1, color 2) (shape circle, size 8, color 2)\n(shape circle, size 1, color 2) (shape circle, size 6, color 2) (shape circle, size 6, color 2)\n(shape circle, size 6, color 2) (shape circle, size 4, color 2) (shape circle, size 5, color 2)\n\n(shape heart, size 8, color 8) (shape heart, size 7, color 8) (shape heart, size 8, color 8)\n(shape heart, size 7, color 8) (shape heart, size 5, color 8) (shape heart, size 7, color 8)\n(shape heart, size 5, color 8) (shape heart, size 8, color 8) (shape heart, size 4, color 8)\n\n(shape heart, size 2, color 9) (shape heart, size 8, color 9) (shape heart, size 1, color 9)\n(shape heart, size 7, color 9) (shape heart, size 2, color 9) (shape heart, size 7, color 9)\n(shape heart, size 8, color 9) (shape heart, size 7, color 9) (shape heart, size ",
+   "zero": "(shape heart, size 8, color 9) (shape heart, size 7, color 9) (shape heart, size ",
+   "answer_tok": "2"
+  },
+  "dist3@color": {
+   "full": "(shape triangle, size 5, color 9) (shape triangle, size 5, color 3) (shape triangle, size 5, color 2)\n(shape triangle, size 5, color 3) (shape triangle, size 5, color 2) (shape triangle, size 5, color 9)\n(shape triangle, size 5, color 2) (shape triangle, size 5, color 9) (shape triangle, size 5, color 3)\n\n(shape triangle, size 7, color 6) (shape triangle, size 7, color 5) (shape triangle, size 7, color 4)\n(shape triangle, size 7, color 4) (shape triangle, size 7, color 6) (shape triangle, size 7, color 5)\n(shape triangle, size 7, color 5) (shape triangle, size 7, color 4) (shape triangle, size 7, color 6)\n\n(shape star, size 3, color 2) (shape star, size 3, color 9) (shape star, size 3, color 6)\n(shape star, size 3, color 6) (shape star, size 3, color 2) (shape star, size 3, color 9)\n(shape star, size 3, color 9) (shape star, size 3, color 6) (shape star, size 3, color ",
+   "corrupted": "(shape triangle, size 5, color 9) (shape triangle, size 5, color 3) (shape triangle, size 5, color 9)\n(shape triangle, size 5, color 3) (shape triangle, size 5, color 2) (shape triangle, size 5, color 6)\n(shape triangle, size 5, color 2) (shape triangle, size 5, color 9) (shape triangle, size 5, color 9)\n\n(shape triangle, size 7, color 6) (shape triangle, size 7, color 5) (shape triangle, size 7, color 3)\n(shape triangle, size 7, color 4) (shape triangle, size 7, color 6) (shape triangle, size 7, color 2)\n(shape triangle, size 7, color 5) (shape triangle, size 7, color 4) (shape triangle, size 7, color 4)\n\n(shape star, size 3, color 2) (shape star, size 3, color 9) (shape star, size 3, color 5)\n(shape star, size 3, color 6) (shape star, size 3, color 2) (shape star, size 3, color 6)\n(shape star, size 3, color 9) (shape star, size 3, color 6) (shape star, size 3, color ",
+   "zero": "(shape star, size 3, color 9) (shape star, size 3, color 6) (shape star, size 3, color ",
+   "answer_tok": "2"
+  },
+  "dist3@shape": {
+   "full": "(shape diamond, size 3, color 6) (shape heart, size 3, color 6) (shape star, size 3, color 6)\n(shape star, size 3, color 6) (shape diamond, size 3, color 6) (shape heart, size 3, color 6)\n(shape heart, size 3, color 6) (shape star, size 3, color 6) (shape diamond, size 3, color 6)\n\n(shape heart, size 4, color 1) (shape square, size 4, color 1) (shape cross, size 4, color 1)\n(shape cross, size 4, color 1) (shape heart, size 4, color 1) (shape square, size 4, color 1)\n(shape square, size 4, color 1) (shape cross, size 4, color 1) (shape heart, size 4, color 1)\n\n(shape cross, size 5, color 5) (shape circle, size 5, color 5) (shape diamond, size 5, color 5)\n(shape diamond, size 5, color 5) (shape cross, size 5, color 5) (shape circle, size 5, color 5)\n(shape circle, size 5, color 5) (shape diamond, size 5, color 5) (shape",
+   "corrupted": "(shape diamond, size 3, color 6) (shape heart, size 3, color 6) (shape circle, size 3, color 6)\n(shape star, size 3, color 6) (shape diamond, size 3, color 6) (shape square, size 3, color 6)\n(shape heart, size 3, color 6) (shape star, size 3, color 6) (shape star, size 3, color 6)\n\n(shape heart, size 4, color 1) (shape square, size 4, color 1) (shape heart, size 4, color 1)\n(shape cross, size 4, color 1) (shape heart, size 4, color 1) (shape cross, size 4, color 1)\n(shape square, size 4, color 1) (shape cross, size 4, color 1) (shape diamond, size 4, color 1)\n\n(shape cross, size 5, color 5) (shape circle, size 5, color 5) (shape heart, size 5, color 5)\n(shape diamond, size 5, color 5) (shape cross, size 5, color 5) (shape diamond, size 5, color 5)\n(shape circle, size 5, color 5) (shape diamond, size 5, color 5) (shape",
+   "zero": "(shape circle, size 5, color 5) (shape diamond, size 5, color 5) (shape",
+   "answer_tok": " cross"
+  },
+  "prog+1@size": {
+   "full": "(shape heart, size 2, color 2) (shape heart, size 3, color 2) (shape heart, size 4, color 2)\n(shape heart, size 1, color 2) (shape heart, size 2, color 2) (shape heart, size 3, color 2)\n(shape heart, size 7, color 2) (shape heart, size 8, color 2) (shape heart, size 9, color 2)\n\n(shape square, size 3, color 8) (shape square, size 4, color 8) (shape square, size 5, color 8)\n(shape square, size 7, color 8) (shape square, size 8, color 8) (shape square, size 9, color 8)\n(shape square, size 6, color 8) (shape square, size 7, color 8) (shape square, size 8, color 8)\n\n(shape circle, size 6, color 1) (shape circle, size 7, color 1) (shape circle, size 8, color 1)\n(shape circle, size 5, color 1) (shape circle, size 6, color 1) (shape circle, size 7, color 1)\n(shape circle, size 4, color 1) (shape circle, size 5, color 1) (shape circle, size ",
+   "corrupted": "(shape heart, size 2, color 2) (shape heart, size 3, color 2) (shape heart, size 3, color 2)\n(shape heart, size 1, color 2) (shape heart, size 2, color 2) (shape heart, size 8, color 2)\n(shape heart, size 7, color 2) (shape heart, size 8, color 2) (shape heart, size 5, color 2)\n\n(shape square, size 3, color 8) (shape square, size 4, color 8) (shape square, size 7, color 8)\n(shape square, size 7, color 8) (shape square, size 8, color 8) (shape square, size 8, color 8)\n(shape square, size 6, color 8) (shape square, size 7, color 8) (shape square, size 9, color 8)\n\n(shape circle, size 6, color 1) (shape circle, size 7, color 1) (shape circle, size 4, color 1)\n(shape circle, size 5, color 1) (shape circle, size 6, color 1) (shape circle, size 9, color 1)\n(shape circle, size 4, color 1) (shape circle, size 5, color 1) (shape circle, size ",
+   "zero": "(shape circle, size 4, color 1) (shape circle, size 5, color 1) (shape circle, size ",
+   "answer_tok": "6"
+  },
+  "prog+1@color": {
+   "full": "(shape circle, size 2, color 2) (shape circle, size 2, color 3) (shape circle, size 2, color 4)\n(shape circle, size 2, color 6) (shape circle, size 2, color 7) (shape circle, size 2, color 8)\n(shape circle, size 2, color 1) (shape circle, size 2, color 2) (shape circle, size 2, color 3)\n\n(shape square, size 7, color 5) (shape square, size 7, color 6) (shape square, size 7, color 7)\n(shape square, size 7, color 3) (shape square, size 7, color 4) (shape square, size 7, color 5)\n(shape square, size 7, color 2) (shape square, size 7, color 3) (shape square, size 7, color 4)\n\n(shape triangle, size 3, color 4) (shape triangle, size 3, color 5) (shape triangle, size 3, color 6)\n(shape triangle, size 3, color 3) (shape triangle, size 3, color 4) (shape triangle, size 3, color 5)\n(shape triangle, size 3, color 2) (shape triangle, size 3, color 3) (shape triangle, size 3, color ",
+   "corrupted": "(shape circle, size 2, color 2) (shape circle, size 2, color 3) (shape circle, size 2, color 6)\n(shape circle, size 2, color 6) (shape circle, size 2, color 7) (shape circle, size 2, color 5)\n(shape circle, size 2, color 1) (shape circle, size 2, color 2) (shape circle, size 2, color 4)\n\n(shape square, size 7, color 5) (shape square, size 7, color 6) (shape square, size 7, color 4)\n(shape square, size 7, color 3) (shape square, size 7, color 4) (shape square, size 7, color 3)\n(shape square, size 7, color 2) (shape square, size 7, color 3) (shape square, size 7, color 7)\n\n(shape triangle, size 3, color 4) (shape triangle, size 3, color 5) (shape triangle, size 3, color 5)\n(shape triangle, size 3, color 3) (shape triangle, size 3, color 4) (shape triangle, size 3, color 8)\n(shape triangle, size 3, color 2) (shape triangle, size 3, color 3) (shape triangle, size 3, color ",
+   "zero": "(shape triangle, size 3, color 2) (shape triangle, size 3, color 3) (shape triangle, size 3, color ",
+   "answer_tok": "4"
+  },
+  "prog-1@size": {
+   "full": "(shape circle, size 6, color 4) (shape circle, size 5, color 4) (shape circle, size 4, color 4)\n(shape circle, size 9, color 4) (shape circle, size 8, color 4) (shape circle, size 7, color 4)\n(shape circle, size 8, color 4) (shape circle, size 7, color 4) (shape circle, size 6, color 4)\n\n(shape heart, size 8, color 6) (shape heart, size 7, color 6) (shape heart, size 6, color 6)\n(shape heart, size 3, color 6) (shape heart, size 2, color 6) (shape heart, size 1, color 6)\n(shape heart, size 5, color 6) (shape heart, size 4, color 6) (shape heart, size 3, color 6)\n\n(shape star, size 6, color 7) (shape star, size 5, color 7) (shape star, size 4, color 7)\n(shape star, size 7, color 7) (shape star, size 6, color 7) (shape star, size 5, color 7)\n(shape star, size 8, color 7) (shape star, size 7, color 7) (shape star, size ",
+   "corrupted": "(shape circle, size 6, color 4) (shape circle, size 5, color 4) (shape circle, size 1, color 4)\n(shape circle, size 9, color 4) (shape circle, size 8, color 4) (shape circle, size 6, color 4)\n(shape circle, size 8, color 4) (shape circle, size 7, color 4) (shape circle, size 3, color 4)\n\n(shape heart, size 8, color 6) (shape heart, size 7, color 6) (shape heart, size 4, color 6)\n(shape heart, size 3, color 6) (shape heart, size 2, color 6) (shape heart, size 5, color 6)\n(shape heart, size 5, color 6) (shape heart, size 4, color 6) (shape heart, size 4, color 6)\n\n(shape star, size 6, color 7) (shape star, size 5, color 7) (shape star, size 7, color 7)\n(shape star, size 7, color 7) (shape star, size 6, color 7) (shape star, size 6, color 7)\n(shape star, size 8, color 7) (shape star, size 7, color 7) (shape star, size ",
+   "zero": "(shape star, size 8, color 7) (shape star, size 7, color 7) (shape star, size ",
+   "answer_tok": "6"
+  },
+  "prog-1@color": {
+   "full": "(shape circle, size 2, color 3) (shape circle, size 2, color 2) (shape circle, size 2, color 1)\n(shape circle, size 2, color 9) (shape circle, size 2, color 8) (shape circle, size 2, color 7)\n(shape circle, size 2, color 6) (shape circle, size 2, color 5) (shape circle, size 2, color 4)\n\n(shape cross, size 9, color 6) (shape cross, size 9, color 5) (shape cross, size 9, color 4)\n(shape cross, size 9, color 3) (shape cross, size 9, color 2) (shape cross, size 9, color 1)\n(shape cross, size 9, color 9) (shape cross, size 9, color 8) (shape cross, size 9, color 7)\n\n(shape heart, size 8, color 9) (shape heart, size 8, color 8) (shape heart, size 8, color 7)\n(shape heart, size 8, color 3) (shape heart, size 8, color 2) (shape heart, size 8, color 1)\n(shape heart, size 8, color 6) (shape heart, size 8, color 5) (shape heart, size 8, color ",
+   "corrupted": "(shape circle, size 2, color 3) (shape circle, size 2, color 2) (shape circle, size 2, color 7)\n(shape circle, size 2, color 9) (shape circle, size 2, color 8) (shape circle, size 2, color 4)\n(shape circle, size 2, color 6) (shape circle, size 2, color 5) (shape circle, size 2, color 7)\n\n(shape cross, size 9, color 6) (shape cross, size 9, color 5) (shape cross, size 9, color 1)\n(shape cross, size 9, color 3) (shape cross, size 9, color 2) (shape cross, size 9, color 7)\n(shape cross, size 9, color 9) (shape cross, size 9, color 8) (shape cross, size 9, color 1)\n\n(shape heart, size 8, color 9) (shape heart, size 8, color 8) (shape heart, size 8, color 1)\n(shape heart, size 8, color 3) (shape heart, size 8, color 2) (shape heart, size 8, color 4)\n(shape heart, size 8, color 6) (shape heart, size 8, color 5) (shape heart, size 8, color ",
+   "zero": "(shape heart, size 8, color 6) (shape heart, size 8, color 5) (shape heart, size 8, color ",
+   "answer_tok": "4"
+  }
+ }
+}

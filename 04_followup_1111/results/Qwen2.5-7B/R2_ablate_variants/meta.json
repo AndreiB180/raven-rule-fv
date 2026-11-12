@@ -1,0 +1,61 @@
+{
+ "tasks": {
+  "constant": {
+   "n_test": 150,
+   "n_mean": 100,
+   "n_donor": 16,
+   "T": 79
+  },
+  "distribute_three": {
+   "n_test": 150,
+   "n_mean": 100,
+   "n_donor": 16,
+   "T": 79
+  },
+  "copy": {
+   "n_test": 150,
+   "n_mean": 100,
+   "n_donor": 16,
+   "T": 79
+  },
+  "prog:-1": {
+   "n_test": 60,
+   "n_mean": 100,
+   "n_donor": 16,
+   "T": 79
+  },
+  "prog:+1": {
+   "n_test": 53,
+   "n_mean": 100,
+   "n_donor": 16,
+   "T": 79
+  }
+ },
+ "args": {
+  "model": "/data/cogreason/models/Qwen2.5-7B",
+  "v1": "/data/cogreason/results/02_rpm_rule_fv/Qwen2.5-7B/v1_K2",
+  "v2": "/data/cogreason/results/02_rpm_rule_fv/Qwen2.5-7B/v2_prog_succ",
+  "ea": "/data/cogreason/results/04_followup_1111/Qwen2.5-7B/EA_ablate",
+  "out": "/data/cogreason/results/04_followup_1111/Qwen2.5-7B/R2_ablate_variants",
+  "ks": "10,40",
+  "n_rand": 3,
+  "n_mean": 100,
+  "n_donor": 16,
+  "tasks": "constant,distribute_three,copy,prog:-1,prog:+1",
+  "max_items": 0
+ },
+ "model": "Qwen2.5-7B",
+ "sets": [
+  "constant|k10",
+  "constant|k40",
+  "progression|k10",
+  "progression|k40",
+  "distribute_three|k10",
+  "distribute_three|k40",
+  "copy|k10",
+  "copy|k40"
+ ],
+ "n_cond": 321,
+ "gpu": "5",
+ "elapsed_s": 1029.5666506290436
+}

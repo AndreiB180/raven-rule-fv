@@ -1,0 +1,82 @@
+{
+ "args": {
+  "model": "~/cogreason/models/Qwen2.5-32B",
+  "v1": "~/cogreason/results/02_rpm_rule_fv/Qwen2.5-32B/v1_K2",
+  "v2": "~/cogreason/results/02_rpm_rule_fv/Qwen2.5-32B/v2_prog_succ",
+  "out": "~/cogreason/results/02_rpm_rule_fv/Qwen2.5-32B/stats_eval",
+  "antonym_fv": "",
+  "n_rule": 200,
+  "n_prog": 120,
+  "seed": 1000
+ },
+ "model": "Qwen2.5-32B",
+ "items": [
+  {
+   "task": "v1",
+   "target": "constant",
+   "n": 200
+  },
+  {
+   "task": "v1",
+   "target": "progression",
+   "n": 200
+  },
+  {
+   "task": "v1",
+   "target": "distribute_three",
+   "n": 200
+  },
+  {
+   "task": "v1",
+   "target": "arithmetic",
+   "n": 200
+  },
+  {
+   "task": "v1",
+   "target": "copy",
+   "n": 200
+  }
+ ],
+ "shared_heads": [
+  [
+   49,
+   9
+  ],
+  [
+   51,
+   30
+  ],
+  [
+   45,
+   29
+  ],
+  [
+   45,
+   27
+  ],
+  [
+   41,
+   39
+  ],
+  [
+   45,
+   26
+  ],
+  [
+   49,
+   5
+  ],
+  [
+   48,
+   26
+  ],
+  [
+   50,
+   24
+  ],
+  [
+   41,
+   35
+  ]
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "model": "~/cogreason/models/Meta-Llama-3.1-8B",
+ "out": "~/cogreason/results/02_rpm_rule_fv/Meta-Llama-3.1-8B/v2_transplant",
+ "v1": "~/cogreason/results/02_rpm_rule_fv/Meta-Llama-3.1-8B/v1_K2",
+ "v2": "~/cogreason/results/02_rpm_rule_fv/Meta-Llama-3.1-8B/v2_prog_succ",
+ "K": 2,
+ "seed": 3,
+ "n": 100,
+ "n_mean": 100,
+ "alphas": "0,0.5,1,2,3,4,6"
+}

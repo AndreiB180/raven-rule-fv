@@ -1,0 +1,177 @@
+{
+ "args": {
+  "model": "~/cogreason/models/Meta-Llama-3.1-8B",
+  "out": "~/cogreason/results/02_rpm_rule_fv/Meta-Llama-3.1-8B/v1_K2",
+  "K": 2,
+  "seed": 0,
+  "n_train": 200,
+  "n_valid": 120,
+  "n_test": 200,
+  "n_amb": 100,
+  "n_mean": 100,
+  "n_cie": 50,
+  "ks": "5,10,20",
+  "k_main": 10,
+  "alphas": "0,0.5,1,2,3",
+  "min_acc": 0.3,
+  "antonym_fv": "",
+  "cie": "exact"
+ },
+ "example": {
+  "constant": {
+   "rule": "constant",
+   "alt": null,
+   "matrix": [
+    [
+     7,
+     7,
+     7
+    ],
+    [
+     2,
+     2,
+     2
+    ],
+    [
+     3,
+     3,
+     3
+    ]
+   ],
+   "answer": 3,
+   "preds": {
+    "constant": 3,
+    "progression": null,
+    "distribute_three": null,
+    "arithmetic": 6
+   },
+   "full": "[2] [2] [2]\n[5] [5] [5]\n[1] [1] [1]\n\n[4] [4] [4]\n[9] [9] [9]\n[6] [6] [6]\n\n[7] [7] [7]\n[2] [2] [2]\n[3] [3] [",
+   "corrupted": "[2] [2] [1]\n[5] [5] [7]\n[1] [1] [2]\n\n[4] [4] [5]\n[9] [9] [6]\n[6] [6] [9]\n\n[7] [7] [2]\n[2] [2] [4]\n[3] [3] [",
+   "zero": "[3] [3] [",
+   "tid": 18
+  },
+  "progression": {
+   "rule": "progression",
+   "alt": null,
+   "matrix": [
+    [
+     5,
+     7,
+     9
+    ],
+    [
+     3,
+     5,
+     7
+    ],
+    [
+     2,
+     4,
+     6
+    ]
+   ],
+   "answer": 6,
+   "preds": {
+    "constant": null,
+    "progression": 6,
+    "distribute_three": null,
+    "arithmetic": 6
+   },
+   "full": "[6] [5] [4]\n[4] [3] [2]\n[5] [4] [3]\n\n[5] [4] [3]\n[9] [8] [7]\n[8] [7] [6]\n\n[5] [7] [9]\n[3] [5] [7]\n[2] [4] [",
+   "corrupted": "[6] [5] [6]\n[4] [3] [4]\n[5] [4] [7]\n\n[5] [4] [9]\n[9] [8] [3]\n[8] [7] [7]\n\n[5] [7] [3]\n[3] [5] [2]\n[2] [4] [",
+   "zero": "[2] [4] [",
+   "tid": 21
+  },
+  "distribute_three": {
+   "rule": "distribute_three",
+   "alt": null,
+   "matrix": [
+    [
+     8,
+     6,
+     9
+    ],
+    [
+     9,
+     8,
+     6
+    ],
+    [
+     6,
+     9,
+     8
+    ]
+   ],
+   "answer": 8,
+   "preds": {
+    "constant": null,
+    "progression": null,
+    "distribute_three": 8,
+    "arithmetic": null
+   },
+   "full": "[3] [7] [9]\n[7] [9] [3]\n[9] [3] [7]\n\n[8] [9] [7]\n[7] [8] [9]\n[9] [7] [8]\n\n[8] [6] [9]\n[9] [8] [6]\n[6] [9] [",
+   "corrupted": "[3] [7] [7]\n[7] [9] [9]\n[9] [3] [9]\n\n[8] [9] [3]\n[7] [8] [6]\n[9] [7] [7]\n\n[8] [6] [8]\n[9] [8] [9]\n[6] [9] [",
+   "zero": "[6] [9] [",
+   "tid": 23
+  },
+  "arithmetic": {
+   "rule": "arithmetic",
+   "alt": null,
+   "matrix": [
+    [
+     1,
+     4,
+     5
+    ],
+    [
+     4,
+     1,
+     5
+    ],
+    [
+     3,
+     3,
+     6
+    ]
+   ],
+   "answer": 6,
+   "preds": {
+    "constant": 3,
+    "progression": null,
+    "distribute_three": null,
+    "arithmetic": 6
+   },
+   "full": "[5] [3] [8]\n[2] [3] [5]\n[3] [3] [6]\n\n[5] [1] [6]\n[4] [3] [7]\n[2] [1] [3]\n\n[1] [4] [5]\n[4] [1] [5]\n[3] [3] [",
+   "corrupted": "[5] [3] [6]\n[2] [3] [3]\n[3] [3] [5]\n\n[5] [1] [5]\n[4] [3] [5]\n[2] [1] [8]\n\n[1] [4] [6]\n[4] [1] [7]\n[3] [3] [",
+   "zero": "[3] [3] [",
+   "tid": 21
+  },
+  "copy": {
+   "rule": "copy",
+   "alt": null,
+   "matrix": [
+    [
+     3,
+     8,
+     8
+    ],
+    [
+     7,
+     8,
+     8
+    ],
+    [
+     6,
+     7,
+     7
+    ]
+   ],
+   "answer": 7,
+   "preds": {},
+   "full": "[8] [2] [2]\n[6] [4] [4]\n[5] [8] [8]\n\n[3] [2] [2]\n[9] [3] [3]\n[8] [3] [3]\n\n[3] [8] [8]\n[7] [8] [8]\n[6] [7] [",
+   "corrupted": "[8] [2] [8]\n[6] [4] [2]\n[5] [8] [4]\n\n[3] [2] [8]\n[9] [3] [8]\n[8] [3] [2]\n\n[3] [8] [3]\n[7] [8] [3]\n[6] [7] [",
+   "zero": "[6] [7] [",
+   "tid": 22
+  }
+ }
+}

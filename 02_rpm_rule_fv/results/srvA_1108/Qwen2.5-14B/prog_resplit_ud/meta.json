@@ -1,0 +1,362 @@
+{
+ "args": {
+  "model": "~/cogreason/models/Qwen2.5-14B",
+  "v1": "~/cogreason/results/02_rpm_rule_fv/Qwen2.5-14B/v1_K2",
+  "v2": "~/cogreason/results/02_rpm_rule_fv/Qwen2.5-14B/v2_prog_succ",
+  "out": "~/cogreason/results/02_rpm_rule_fv/Qwen2.5-14B/prog_resplit_ud",
+  "cie": "exact",
+  "K": 2,
+  "split_seed": 11,
+  "seed": 12,
+  "frac": "0.20,0.15",
+  "n_test_d": 50,
+  "n_train": 200,
+  "n_valid": 120,
+  "n_mean": 100,
+  "n_cie": 50,
+  "d_n_train": 120,
+  "d_n_valid": 80,
+  "d_n_cie": 40,
+  "k": 10,
+  "smoke": false,
+  "v1_shots": "uniform_d",
+  "data_only": false,
+  "no_cue_shots": true,
+  "from_state": ""
+ },
+ "model": "Qwen2.5-14B",
+ "split_counts": {
+  "-2": {
+   "train": 12,
+   "valid": 9,
+   "test": 39
+  },
+  "-1": {
+   "train": 42,
+   "valid": 32,
+   "test": 136
+  },
+  "+1": {
+   "train": 42,
+   "valid": 32,
+   "test": 136
+  },
+  "+2": {
+   "train": 12,
+   "valid": 9,
+   "test": 39
+  }
+ },
+ "v1_shot_absd2_share": {
+  "train": 0.4775,
+  "valid": 0.5333333333333333,
+  "test": 0.48314606741573035
+ },
+ "n_rows_nc": 8188,
+ "n_test_per_d": {
+  "-2": 39,
+  "-1": 50,
+  "+1": 50,
+  "+2": 39
+ },
+ "best_layer": {
+  "fv:progression": 28,
+  "prog:pooled": 28,
+  "prog:-2": 28,
+  "prog:-2@pooledheads": 28,
+  "prog:-1": 28,
+  "prog:-1@pooledheads": 28,
+  "prog:+1": 29,
+  "prog:+1@pooledheads": 29,
+  "prog:+2": 29,
+  "prog:+2@pooledheads": 28
+ },
+ "heads": {
+  "fv:progression": [
+   [
+    29,
+    29
+   ],
+   [
+    29,
+    26
+   ],
+   [
+    33,
+    9
+   ],
+   [
+    30,
+    9
+   ],
+   [
+    25,
+    39
+   ],
+   [
+    29,
+    27
+   ],
+   [
+    25,
+    27
+   ],
+   [
+    25,
+    26
+   ],
+   [
+    34,
+    24
+   ],
+   [
+    36,
+    36
+   ]
+  ],
+  "prog:pooled": [
+   [
+    34,
+    24
+   ],
+   [
+    29,
+    26
+   ],
+   [
+    29,
+    29
+   ],
+   [
+    25,
+    35
+   ],
+   [
+    25,
+    39
+   ],
+   [
+    33,
+    9
+   ],
+   [
+    29,
+    27
+   ],
+   [
+    30,
+    28
+   ],
+   [
+    25,
+    26
+   ],
+   [
+    31,
+    33
+   ]
+  ],
+  "prog:-2": [
+   [
+    29,
+    29
+   ],
+   [
+    34,
+    24
+   ],
+   [
+    29,
+    26
+   ],
+   [
+    25,
+    35
+   ],
+   [
+    25,
+    39
+   ],
+   [
+    32,
+    26
+   ],
+   [
+    30,
+    28
+   ],
+   [
+    45,
+    10
+   ],
+   [
+    31,
+    33
+   ],
+   [
+    29,
+    27
+   ]
+  ],
+  "prog:-1": [
+   [
+    29,
+    29
+   ],
+   [
+    34,
+    24
+   ],
+   [
+    29,
+    26
+   ],
+   [
+    25,
+    35
+   ],
+   [
+    25,
+    39
+   ],
+   [
+    29,
+    27
+   ],
+   [
+    33,
+    9
+   ],
+   [
+    30,
+    28
+   ],
+   [
+    36,
+    35
+   ],
+   [
+    25,
+    26
+   ]
+  ],
+  "prog:+1": [
+   [
+    34,
+    24
+   ],
+   [
+    29,
+    26
+   ],
+   [
+    25,
+    39
+   ],
+   [
+    33,
+    9
+   ],
+   [
+    25,
+    35
+   ],
+   [
+    29,
+    29
+   ],
+   [
+    29,
+    27
+   ],
+   [
+    33,
+    5
+   ],
+   [
+    25,
+    26
+   ],
+   [
+    33,
+    31
+   ]
+  ],
+  "prog:+2": [
+   [
+    29,
+    29
+   ],
+   [
+    25,
+    35
+   ],
+   [
+    34,
+    24
+   ],
+   [
+    29,
+    26
+   ],
+   [
+    25,
+    39
+   ],
+   [
+    47,
+    32
+   ],
+   [
+    31,
+    33
+   ],
+   [
+    36,
+    30
+   ],
+   [
+    36,
+    32
+   ],
+   [
+    29,
+    35
+   ]
+  ]
+ },
+ "norm": {
+  "fv:progression": 34.83237838745117,
+  "prog:pooled": 35.299583435058594,
+  "prog:-2": 44.468597412109375,
+  "prog:-2@pooledheads": 42.190704345703125,
+  "prog:-1": 40.18339157104492,
+  "prog:-1@pooledheads": 40.32612609863281,
+  "prog:+1": 40.144195556640625,
+  "prog:+1@pooledheads": 36.465030670166016,
+  "prog:+2": 44.91604995727539,
+  "prog:+2@pooledheads": 41.182289123535156
+ },
+ "frozen_layers": {
+  "fv:constant": 33,
+  "fv:distribute_three": 33,
+  "fv:arithmetic": 39,
+  "fv:copy": 33,
+  "fv:progression_orig": 28
+ },
+ "frozen_norm": {
+  "fv:constant": 38.73371505737305,
+  "fv:distribute_three": 41.093318939208984,
+  "fv:arithmetic": 16.45024299621582,
+  "fv:copy": 44.773250579833984,
+  "fv:progression_orig": 67.93244171142578
+ },
+ "orig_overlap": {
+  "v1_trainvalid_queries": 218,
+  "v2_trainvalid_queries": 373,
+  "test_in_v1": 88,
+  "test_in_v2": 138
+ },
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "elapsed_s": 5387.743884086609
+}

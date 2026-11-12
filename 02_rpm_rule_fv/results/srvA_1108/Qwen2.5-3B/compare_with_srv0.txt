@@ -1,0 +1,24 @@
+v1 extracted: old ['constant', 'progression', 'distribute_three', 'arithmetic', 'copy'] | new ['constant', 'progression', 'distribute_three', 'arithmetic', 'copy']
+v1 best layer: old {'constant': 19, 'progression': 24, 'distribute_three': 25, 'arithmetic': 6, 'copy': 27} | new {'constant': 19, 'progression': 24, 'distribute_three': 25, 'arithmetic': 6, 'copy': 27}
+v1 top-10 heads identical (same order): {'constant': True, 'progression': True, 'distribute_three': True, 'arithmetic': True, 'copy': True}
+v1 shared heads identical: True
+v1 FV norm old/new: constant 39.613/39.613, progression 23.787/23.787, distribute_three 35.799/35.799, arithmetic 23.589/23.589, copy 42.512/42.512
+v1 gpu: old NVIDIA A100-PCIE-40GB | new NVIDIA A100-SXM4-80GB; elapsed old 18.0 min | new 14.9 min
+  v1_K2/behavior.csv full: rows 11, unmatched 0, differ 0, max |diff| 0.0000
+  v1_K2/behavior.csv corrupted: rows 11, unmatched 0, differ 0, max |diff| 0.0000
+  v1_K2/behavior.csv zero: rows 11, unmatched 0, differ 0, max |diff| 0.0000
+  v1_K2/recovery.csv acc: rows 72, unmatched 0, differ 0, max |diff| 0.0000
+  v1_K2/layer_sweep.csv valid_acc: rows 540, unmatched 0, differ 0, max |diff| 0.0000
+  v1_K2/ambiguous.csv rate_rule: rows 96, unmatched 0, differ 0, max |diff| 0.0000
+  v1_K2/ambiguous.csv rate_alt: rows 96, unmatched 0, differ 0, max |diff| 0.0000
+  v1_K2/transplant_dose.csv rate_alt: rows 90, unmatched 0, differ 0, max |diff| 0.0000
+  v1_K2/transplant_dose.csv p_alt_mean: rows 90, unmatched 0, differ 0, max |diff| 0.0000
+v2 best layer differs for: []
+v2 heads differ for: []
+  v2_prog_succ/behavior.csv full: rows 8, unmatched 0, differ 0, max |diff| 0.0000
+  v2_prog_succ/behavior.csv corrupted: rows 8, unmatched 0, differ 0, max |diff| 0.0000
+  v2_prog_succ/behavior.csv zero: rows 8, unmatched 0, differ 0, max |diff| 0.0000
+  v2_prog_succ/cross.csv acc: rows 576, unmatched 0, differ 0, max |diff| 0.0000
+  v2_prog_succ/transplant.csv rate_prog: rows 60, unmatched 0, differ 0, max |diff| 0.0000
+  v2_prog_succ/transplant.csv rate_dist3: rows 60, unmatched 0, differ 0, max |diff| 0.0000
+  v2_prog_succ/layer_sweep.csv valid_acc: rows 504, unmatched 0, differ 0, max |diff| 0.0000

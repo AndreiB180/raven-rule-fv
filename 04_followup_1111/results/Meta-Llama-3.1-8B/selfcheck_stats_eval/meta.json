@@ -1,0 +1,87 @@
+{
+ "args": {
+  "model": "/data/cogreason/models/Meta-Llama-3.1-8B",
+  "v1": "/data/cogreason/results/02_rpm_rule_fv/Meta-Llama-3.1-8B/v1_K2",
+  "v2": "/data/cogreason/results/02_rpm_rule_fv/Meta-Llama-3.1-8B/v2_prog_succ",
+  "out": "/data/cogreason/results/04_followup_1111/Meta-Llama-3.1-8B/selfcheck_stats_eval",
+  "antonym_fv": "",
+  "n_rule": 200,
+  "n_prog": 120,
+  "seed": 1000,
+  "only": "v1,v2",
+  "headsel_state": "",
+  "headsel_rule": "constant",
+  "headsel_ks": "10,80"
+ },
+ "model": "Meta-Llama-3.1-8B",
+ "items": [
+  {
+   "task": "v1",
+   "target": "constant",
+   "n": 200
+  },
+  {
+   "task": "v1",
+   "target": "progression",
+   "n": 200
+  },
+  {
+   "task": "v1",
+   "target": "distribute_three",
+   "n": 200
+  },
+  {
+   "task": "v1",
+   "target": "arithmetic",
+   "n": 200
+  },
+  {
+   "task": "v1",
+   "target": "copy",
+   "n": 200
+  }
+ ],
+ "shared_heads": [
+  [
+   15,
+   17
+  ],
+  [
+   16,
+   29
+  ],
+  [
+   15,
+   1
+  ],
+  [
+   15,
+   28
+  ],
+  [
+   15,
+   2
+  ],
+  [
+   15,
+   16
+  ],
+  [
+   15,
+   30
+  ],
+  [
+   13,
+   27
+  ],
+  [
+   10,
+   5
+  ],
+  [
+   30,
+   31
+  ]
+ ],
+ "headsel": []
+}

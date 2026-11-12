@@ -1,0 +1,350 @@
+{
+ "args": {
+  "model": "~/cogreason/models/Qwen2.5-7B",
+  "v1": "~/cogreason/results/02_rpm_rule_fv/Qwen2.5-7B/v1_K2",
+  "v2": "~/cogreason/results/02_rpm_rule_fv/Qwen2.5-7B/v2_prog_succ",
+  "out": "~/cogreason/results/02_rpm_rule_fv/Qwen2.5-7B/prog_resplit",
+  "cie": "exact",
+  "K": 2,
+  "split_seed": 11,
+  "seed": 12,
+  "frac": "0.20,0.15",
+  "n_test_d": 50,
+  "n_train": 200,
+  "n_valid": 120,
+  "n_mean": 100,
+  "n_cie": 50,
+  "d_n_train": 120,
+  "d_n_valid": 80,
+  "d_n_cie": 40,
+  "k": 10,
+  "smoke": false
+ },
+ "model": "Qwen2.5-7B",
+ "split_counts": {
+  "-2": {
+   "train": 12,
+   "valid": 9,
+   "test": 39
+  },
+  "-1": {
+   "train": 42,
+   "valid": 32,
+   "test": 136
+  },
+  "+1": {
+   "train": 42,
+   "valid": 32,
+   "test": 136
+  },
+  "+2": {
+   "train": 12,
+   "valid": 9,
+   "test": 39
+  }
+ },
+ "n_test_per_d": {
+  "-2": 39,
+  "-1": 50,
+  "+1": 50,
+  "+2": 39
+ },
+ "best_layer": {
+  "fv:progression": 19,
+  "prog:pooled": 16,
+  "prog:-2": 19,
+  "prog:-2@pooledheads": 16,
+  "prog:-1": 19,
+  "prog:-1@pooledheads": 19,
+  "prog:+1": 18,
+  "prog:+1@pooledheads": 19,
+  "prog:+2": 16,
+  "prog:+2@pooledheads": 16
+ },
+ "heads": {
+  "fv:progression": [
+   [
+    17,
+    10
+   ],
+   [
+    21,
+    2
+   ],
+   [
+    20,
+    9
+   ],
+   [
+    27,
+    24
+   ],
+   [
+    26,
+    22
+   ],
+   [
+    17,
+    15
+   ],
+   [
+    19,
+    13
+   ],
+   [
+    16,
+    13
+   ],
+   [
+    18,
+    23
+   ],
+   [
+    17,
+    13
+   ]
+  ],
+  "prog:pooled": [
+   [
+    21,
+    2
+   ],
+   [
+    16,
+    13
+   ],
+   [
+    20,
+    9
+   ],
+   [
+    22,
+    3
+   ],
+   [
+    21,
+    5
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    17,
+    15
+   ],
+   [
+    17,
+    8
+   ],
+   [
+    22,
+    4
+   ],
+   [
+    19,
+    13
+   ]
+  ],
+  "prog:-2": [
+   [
+    21,
+    2
+   ],
+   [
+    21,
+    5
+   ],
+   [
+    22,
+    3
+   ],
+   [
+    16,
+    13
+   ],
+   [
+    17,
+    15
+   ],
+   [
+    26,
+    22
+   ],
+   [
+    17,
+    8
+   ],
+   [
+    18,
+    23
+   ],
+   [
+    22,
+    4
+   ],
+   [
+    17,
+    18
+   ]
+  ],
+  "prog:-1": [
+   [
+    21,
+    2
+   ],
+   [
+    16,
+    13
+   ],
+   [
+    20,
+    9
+   ],
+   [
+    21,
+    5
+   ],
+   [
+    22,
+    3
+   ],
+   [
+    17,
+    15
+   ],
+   [
+    22,
+    4
+   ],
+   [
+    17,
+    19
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    18,
+    23
+   ]
+  ],
+  "prog:+1": [
+   [
+    20,
+    9
+   ],
+   [
+    16,
+    13
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    21,
+    2
+   ],
+   [
+    17,
+    13
+   ],
+   [
+    17,
+    15
+   ],
+   [
+    19,
+    13
+   ],
+   [
+    22,
+    3
+   ],
+   [
+    20,
+    8
+   ],
+   [
+    17,
+    8
+   ]
+  ],
+  "prog:+2": [
+   [
+    21,
+    2
+   ],
+   [
+    21,
+    5
+   ],
+   [
+    22,
+    3
+   ],
+   [
+    16,
+    13
+   ],
+   [
+    17,
+    8
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    22,
+    4
+   ],
+   [
+    17,
+    15
+   ],
+   [
+    18,
+    16
+   ],
+   [
+    20,
+    9
+   ]
+  ]
+ },
+ "norm": {
+  "fv:progression": 36.527252197265625,
+  "prog:pooled": 26.053543090820312,
+  "prog:-2": 39.37681198120117,
+  "prog:-2@pooledheads": 34.314476013183594,
+  "prog:-1": 30.344005584716797,
+  "prog:-1@pooledheads": 30.219036102294922,
+  "prog:+1": 27.126436233520508,
+  "prog:+1@pooledheads": 25.940210342407227,
+  "prog:+2": 35.07338333129883,
+  "prog:+2@pooledheads": 35.30094909667969
+ },
+ "frozen_layers": {
+  "fv:constant": 19,
+  "fv:distribute_three": 18,
+  "fv:copy": 19,
+  "fv:progression_orig": 16
+ },
+ "frozen_norm": {
+  "fv:constant": 30.222633361816406,
+  "fv:distribute_three": 32.624149322509766,
+  "fv:copy": 31.762422561645508,
+  "fv:progression_orig": 29.134706497192383
+ },
+ "orig_overlap": {
+  "v1_trainvalid_queries": 218,
+  "v2_trainvalid_queries": 373,
+  "test_in_v1": 86,
+  "test_in_v2": 141
+ },
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "elapsed_s": 1310.9878447055817
+}

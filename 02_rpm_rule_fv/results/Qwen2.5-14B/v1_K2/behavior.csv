@@ -1,0 +1,12 @@
+rule,full,corrupted,zero,valid_full,full_alt
+constant,1.0,0.03,1.0,1.0,
+progression,0.99,0.27,0.595,0.9916666666666667,
+distribute_three,1.0,0.39,0.145,1.0,
+arithmetic,0.37,0.2033898305084746,0.17,0.39166666666666666,
+copy,1.0,0.0,0.0,1.0,
+constant|arithmetic,1.0,,,,0.0
+arithmetic|constant,0.39,,,,0.12
+progression|arithmetic,0.98,,,,0.01
+arithmetic|progression,0.38,,,,0.17
+distribute_three|progression,1.0,,,,0.0
+distribute_three|arithmetic,1.0,,,,0.0

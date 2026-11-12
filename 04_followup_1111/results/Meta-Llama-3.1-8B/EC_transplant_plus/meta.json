@@ -1,0 +1,53 @@
+{
+ "args": {
+  "model": "/data/cogreason/models/Meta-Llama-3.1-8B",
+  "out": "/data/cogreason/results/04_followup_1111/Meta-Llama-3.1-8B/EC_transplant_plus",
+  "v1": "/data/cogreason/results/02_rpm_rule_fv/Meta-Llama-3.1-8B/v1_K2",
+  "v2": "/data/cogreason/results/02_rpm_rule_fv/Meta-Llama-3.1-8B/v2_prog_succ",
+  "t2": "/data/cogreason/results/02_rpm_rule_fv/Meta-Llama-3.1-8B/ref_v2_transplant",
+  "K": 2,
+  "seed": 3,
+  "n": 100,
+  "n_mean": 100,
+  "alphas": "0.5,1,2,3,4,6"
+ },
+ "model": "Meta-Llama-3.1-8B",
+ "check": {
+  "replay_identical": true,
+  "rows_compared": 10200,
+  "top1_equal": 0.975,
+  "max_abs_dp": 0.0934801995754242
+ },
+ "layers": {
+  "plus": {
+   "-2": 14,
+   "-1": 15,
+   "1": 12,
+   "2": 11
+  },
+  "prog": {
+   "-2": 14,
+   "-1": 14,
+   "1": 14,
+   "2": 14
+  },
+  "dist3": 16
+ },
+ "norms": {
+  "plus": {
+   "-2": 6.588459491729736,
+   "-1": 6.383939743041992,
+   "1": 17.999176025390625,
+   "2": 16.62911605834961
+  },
+  "prog": {
+   "-2": 6.414957523345947,
+   "-1": 6.072488307952881,
+   "1": 6.358549118041992,
+   "2": 6.206984519958496
+  },
+  "dist3": 7.340861797332764
+ },
+ "gpu": "7",
+ "elapsed_s": 155.7654731273651
+}

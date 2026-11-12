@@ -1,0 +1,35 @@
+{
+ "args": {
+  "model": "/data/cogreason/models/Qwen2.5-3B",
+  "v1": "/data/cogreason/results/02_rpm_rule_fv/Qwen2.5-3B/v1_K2",
+  "eb": "/data/cogreason/results/04_followup_1111/Qwen2.5-3B/EB_missing",
+  "out": "/data/cogreason/results/04_followup_1111/Qwen2.5-3B/R14_eb_layers",
+  "seed": 3100,
+  "n": 200
+ },
+ "model": "Qwen2.5-3B",
+ "own_layer": {
+  "distribute_three": 25,
+  "constant": 19,
+  "progression": 24,
+  "copy": 27,
+  "missing": 23,
+  "perm3": 25
+ },
+ "norm": {
+  "distribute_three": 35.798954010009766,
+  "constant": 39.61261749267578,
+  "progression": 23.78717041015625,
+  "copy": 42.51188659667969,
+  "missing": 28.49518394470215,
+  "perm3": 30.050647735595703
+ },
+ "centre": {
+  "distribute_three": 25,
+  "perm3": 25,
+  "perm3A": 25,
+  "perm3C": 25
+ },
+ "gpu": "4",
+ "elapsed_s": 147.27717638015747
+}

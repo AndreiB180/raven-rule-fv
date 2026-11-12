@@ -1,0 +1,5 @@
+rows: ref 37359, new 37359, matched 37359; conditions only in ref: [], only in new: []
+same matrix and answer: 1.000000; layer equal: 1.000000
+log-prob columns: bitwise equal rows 1.000000; max |diff| 0; mean |diff| 0
+top-1 digit equal: 1.000000; top_is_digit equal: 1.000000; full_correct equal: 1.000000
+SELFCHECK PASS

@@ -1,0 +1,17 @@
+a,b,jaccard_top10
+constant,constant,1.0
+constant,progression,0.25
+constant,distribute_three,0.25
+constant,copy,0.25
+progression,constant,0.25
+progression,progression,1.0
+progression,distribute_three,0.25
+progression,copy,0.1111111111111111
+distribute_three,constant,0.25
+distribute_three,progression,0.25
+distribute_three,distribute_three,1.0
+distribute_three,copy,0.1111111111111111
+copy,constant,0.25
+copy,progression,0.1111111111111111
+copy,distribute_three,0.1111111111111111
+copy,copy,1.0

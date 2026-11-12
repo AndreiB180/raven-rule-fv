@@ -1,0 +1,362 @@
+{
+ "args": {
+  "model": "~/cogreason/models/Qwen2.5-32B",
+  "v1": "~/cogreason/results/02_rpm_rule_fv/Qwen2.5-32B/v1_K2",
+  "v2": "~/cogreason/results/02_rpm_rule_fv/Qwen2.5-32B/v2_prog_succ",
+  "out": "~/cogreason/results/02_rpm_rule_fv/Qwen2.5-32B/prog_resplit_ud",
+  "cie": "atp",
+  "K": 2,
+  "split_seed": 11,
+  "seed": 12,
+  "frac": "0.20,0.15",
+  "n_test_d": 50,
+  "n_train": 200,
+  "n_valid": 120,
+  "n_mean": 100,
+  "n_cie": 50,
+  "d_n_train": 120,
+  "d_n_valid": 80,
+  "d_n_cie": 40,
+  "k": 10,
+  "smoke": false,
+  "v1_shots": "uniform_d",
+  "data_only": false,
+  "no_cue_shots": true,
+  "from_state": ""
+ },
+ "model": "Qwen2.5-32B",
+ "split_counts": {
+  "-2": {
+   "train": 12,
+   "valid": 9,
+   "test": 39
+  },
+  "-1": {
+   "train": 42,
+   "valid": 32,
+   "test": 136
+  },
+  "+1": {
+   "train": 42,
+   "valid": 32,
+   "test": 136
+  },
+  "+2": {
+   "train": 12,
+   "valid": 9,
+   "test": 39
+  }
+ },
+ "v1_shot_absd2_share": {
+  "train": 0.4775,
+  "valid": 0.5333333333333333,
+  "test": 0.48314606741573035
+ },
+ "n_rows_nc": 8188,
+ "n_test_per_d": {
+  "-2": 39,
+  "-1": 50,
+  "+1": 50,
+  "+2": 39
+ },
+ "best_layer": {
+  "fv:progression": 45,
+  "prog:pooled": 44,
+  "prog:-2": 45,
+  "prog:-2@pooledheads": 45,
+  "prog:-1": 44,
+  "prog:-1@pooledheads": 44,
+  "prog:+1": 44,
+  "prog:+1@pooledheads": 44,
+  "prog:+2": 44,
+  "prog:+2@pooledheads": 44
+ },
+ "heads": {
+  "fv:progression": [
+   [
+    45,
+    29
+   ],
+   [
+    45,
+    26
+   ],
+   [
+    41,
+    39
+   ],
+   [
+    45,
+    27
+   ],
+   [
+    50,
+    24
+   ],
+   [
+    49,
+    9
+   ],
+   [
+    46,
+    9
+   ],
+   [
+    53,
+    16
+   ],
+   [
+    41,
+    27
+   ],
+   [
+    50,
+    20
+   ]
+  ],
+  "prog:pooled": [
+   [
+    50,
+    24
+   ],
+   [
+    41,
+    39
+   ],
+   [
+    45,
+    29
+   ],
+   [
+    45,
+    26
+   ],
+   [
+    41,
+    35
+   ],
+   [
+    45,
+    27
+   ],
+   [
+    49,
+    9
+   ],
+   [
+    50,
+    20
+   ],
+   [
+    46,
+    28
+   ],
+   [
+    49,
+    5
+   ]
+  ],
+  "prog:-2": [
+   [
+    50,
+    24
+   ],
+   [
+    45,
+    29
+   ],
+   [
+    45,
+    26
+   ],
+   [
+    41,
+    39
+   ],
+   [
+    41,
+    35
+   ],
+   [
+    45,
+    27
+   ],
+   [
+    46,
+    9
+   ],
+   [
+    63,
+    31
+   ],
+   [
+    50,
+    20
+   ],
+   [
+    46,
+    28
+   ]
+  ],
+  "prog:-1": [
+   [
+    50,
+    24
+   ],
+   [
+    45,
+    29
+   ],
+   [
+    41,
+    39
+   ],
+   [
+    49,
+    9
+   ],
+   [
+    50,
+    20
+   ],
+   [
+    45,
+    27
+   ],
+   [
+    41,
+    35
+   ],
+   [
+    45,
+    26
+   ],
+   [
+    41,
+    27
+   ],
+   [
+    46,
+    28
+   ]
+  ],
+  "prog:+1": [
+   [
+    50,
+    24
+   ],
+   [
+    45,
+    26
+   ],
+   [
+    41,
+    39
+   ],
+   [
+    49,
+    9
+   ],
+   [
+    41,
+    35
+   ],
+   [
+    45,
+    27
+   ],
+   [
+    46,
+    28
+   ],
+   [
+    49,
+    5
+   ],
+   [
+    63,
+    31
+   ],
+   [
+    45,
+    29
+   ]
+  ],
+  "prog:+2": [
+   [
+    50,
+    24
+   ],
+   [
+    45,
+    26
+   ],
+   [
+    45,
+    29
+   ],
+   [
+    41,
+    39
+   ],
+   [
+    41,
+    35
+   ],
+   [
+    47,
+    33
+   ],
+   [
+    45,
+    27
+   ],
+   [
+    50,
+    20
+   ],
+   [
+    63,
+    32
+   ],
+   [
+    46,
+    28
+   ]
+  ]
+ },
+ "norm": {
+  "fv:progression": 62.58843994140625,
+  "prog:pooled": 67.0392837524414,
+  "prog:-2": 102.4381103515625,
+  "prog:-2@pooledheads": 79.86781311035156,
+  "prog:-1": 76.26276397705078,
+  "prog:-1@pooledheads": 78.89584350585938,
+  "prog:+1": 100.11833953857422,
+  "prog:+1@pooledheads": 70.94926452636719,
+  "prog:+2": 74.17213439941406,
+  "prog:+2@pooledheads": 75.02477264404297
+ },
+ "frozen_layers": {
+  "fv:constant": 49,
+  "fv:distribute_three": 44,
+  "fv:arithmetic": 53,
+  "fv:copy": 48,
+  "fv:progression_orig": 1
+ },
+ "frozen_norm": {
+  "fv:constant": 66.51585388183594,
+  "fv:distribute_three": 70.36714172363281,
+  "fv:arithmetic": 65.79254150390625,
+  "fv:copy": 87.08244323730469,
+  "fv:progression_orig": 116.90088653564453
+ },
+ "orig_overlap": {
+  "v1_trainvalid_queries": 218,
+  "v2_trainvalid_queries": 373,
+  "test_in_v1": 88,
+  "test_in_v2": 138
+ },
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "elapsed_s": 2285.6927003860474
+}

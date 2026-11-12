@@ -1,0 +1,352 @@
+{
+ "args": {
+  "model": "~/cogreason/models/Qwen2.5-3B",
+  "v1": "~/cogreason/results/02_rpm_rule_fv/Qwen2.5-3B/v1_K2",
+  "v2": "~/cogreason/results/02_rpm_rule_fv/Qwen2.5-3B/v2_prog_succ",
+  "out": "~/cogreason/results/02_rpm_rule_fv/Qwen2.5-3B/prog_resplit",
+  "cie": "exact",
+  "K": 2,
+  "split_seed": 11,
+  "seed": 12,
+  "frac": "0.20,0.15",
+  "n_test_d": 50,
+  "n_train": 200,
+  "n_valid": 120,
+  "n_mean": 100,
+  "n_cie": 50,
+  "d_n_train": 120,
+  "d_n_valid": 80,
+  "d_n_cie": 40,
+  "k": 10,
+  "smoke": false
+ },
+ "model": "Qwen2.5-3B",
+ "split_counts": {
+  "-2": {
+   "train": 12,
+   "valid": 9,
+   "test": 39
+  },
+  "-1": {
+   "train": 42,
+   "valid": 32,
+   "test": 136
+  },
+  "+1": {
+   "train": 42,
+   "valid": 32,
+   "test": 136
+  },
+  "+2": {
+   "train": 12,
+   "valid": 9,
+   "test": 39
+  }
+ },
+ "n_test_per_d": {
+  "-2": 39,
+  "-1": 50,
+  "+1": 50,
+  "+2": 39
+ },
+ "best_layer": {
+  "fv:progression": 24,
+  "prog:pooled": 24,
+  "prog:-2": 24,
+  "prog:-2@pooledheads": 22,
+  "prog:-1": 24,
+  "prog:-1@pooledheads": 24,
+  "prog:+1": 24,
+  "prog:+1@pooledheads": 24,
+  "prog:+2": 24,
+  "prog:+2@pooledheads": 25
+ },
+ "heads": {
+  "fv:progression": [
+   [
+    25,
+    1
+   ],
+   [
+    25,
+    4
+   ],
+   [
+    25,
+    5
+   ],
+   [
+    25,
+    0
+   ],
+   [
+    25,
+    3
+   ],
+   [
+    26,
+    12
+   ],
+   [
+    32,
+    7
+   ],
+   [
+    31,
+    5
+   ],
+   [
+    33,
+    10
+   ],
+   [
+    28,
+    2
+   ]
+  ],
+  "prog:pooled": [
+   [
+    25,
+    5
+   ],
+   [
+    25,
+    4
+   ],
+   [
+    25,
+    1
+   ],
+   [
+    26,
+    12
+   ],
+   [
+    25,
+    3
+   ],
+   [
+    32,
+    7
+   ],
+   [
+    25,
+    7
+   ],
+   [
+    20,
+    2
+   ],
+   [
+    20,
+    7
+   ],
+   [
+    20,
+    1
+   ]
+  ],
+  "prog:-2": [
+   [
+    25,
+    1
+   ],
+   [
+    25,
+    5
+   ],
+   [
+    26,
+    12
+   ],
+   [
+    20,
+    7
+   ],
+   [
+    25,
+    15
+   ],
+   [
+    31,
+    7
+   ],
+   [
+    10,
+    7
+   ],
+   [
+    20,
+    4
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    24,
+    4
+   ]
+  ],
+  "prog:-1": [
+   [
+    25,
+    5
+   ],
+   [
+    25,
+    1
+   ],
+   [
+    25,
+    4
+   ],
+   [
+    26,
+    12
+   ],
+   [
+    32,
+    7
+   ],
+   [
+    25,
+    2
+   ],
+   [
+    28,
+    2
+   ],
+   [
+    25,
+    7
+   ],
+   [
+    20,
+    1
+   ],
+   [
+    20,
+    2
+   ]
+  ],
+  "prog:+1": [
+   [
+    25,
+    4
+   ],
+   [
+    25,
+    5
+   ],
+   [
+    25,
+    1
+   ],
+   [
+    25,
+    7
+   ],
+   [
+    26,
+    12
+   ],
+   [
+    25,
+    3
+   ],
+   [
+    25,
+    0
+   ],
+   [
+    25,
+    11
+   ],
+   [
+    20,
+    2
+   ],
+   [
+    22,
+    14
+   ]
+  ],
+  "prog:+2": [
+   [
+    25,
+    5
+   ],
+   [
+    25,
+    3
+   ],
+   [
+    32,
+    7
+   ],
+   [
+    26,
+    0
+   ],
+   [
+    25,
+    4
+   ],
+   [
+    25,
+    1
+   ],
+   [
+    20,
+    7
+   ],
+   [
+    20,
+    1
+   ],
+   [
+    31,
+    7
+   ],
+   [
+    26,
+    9
+   ]
+  ]
+ },
+ "norm": {
+  "fv:progression": 25.060029983520508,
+  "prog:pooled": 25.626802444458008,
+  "prog:-2": 20.028995513916016,
+  "prog:-2@pooledheads": 31.311555862426758,
+  "prog:-1": 30.44111442565918,
+  "prog:-1@pooledheads": 29.24051284790039,
+  "prog:+1": 28.470073699951172,
+  "prog:+1@pooledheads": 29.386249542236328,
+  "prog:+2": 28.439802169799805,
+  "prog:+2@pooledheads": 32.475311279296875
+ },
+ "frozen_layers": {
+  "fv:constant": 19,
+  "fv:distribute_three": 25,
+  "fv:arithmetic": 6,
+  "fv:copy": 27,
+  "fv:progression_orig": 24
+ },
+ "frozen_norm": {
+  "fv:constant": 39.61261749267578,
+  "fv:distribute_three": 35.798954010009766,
+  "fv:arithmetic": 23.58888053894043,
+  "fv:copy": 42.51188659667969,
+  "fv:progression_orig": 23.78717041015625
+ },
+ "orig_overlap": {
+  "v1_trainvalid_queries": 218,
+  "v2_trainvalid_queries": 373,
+  "test_in_v1": 86,
+  "test_in_v2": 141
+ },
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "elapsed_s": 587.4586369991302
+}

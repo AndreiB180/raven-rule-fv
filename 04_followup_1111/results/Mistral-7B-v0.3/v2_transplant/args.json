@@ -1,0 +1,11 @@
+{
+ "model": "/data/cogreason/models/Mistral-7B-v0.3",
+ "out": "/data/cogreason/results/04_followup_1111/Mistral-7B-v0.3/v2_transplant",
+ "v1": "/data/cogreason/results/04_followup_1111/Mistral-7B-v0.3/v1_K2",
+ "v2": "/data/cogreason/results/04_followup_1111/Mistral-7B-v0.3/v2_prog_succ",
+ "K": 2,
+ "seed": 3,
+ "n": 100,
+ "n_mean": 100,
+ "alphas": "0,0.5,1,2,3,4,6"
+}

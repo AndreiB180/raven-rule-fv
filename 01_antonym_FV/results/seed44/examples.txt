@@ -1,0 +1,74 @@
+k=10, layer=24
+
+'indistinguishable' (target 'distinguishable') | 'Q: {x}\nA:'
+    base:  indistinguishable\nQ:
+    +FV :  distinguishable\nQ: ind
+'indistinguishable' (target 'distinguishable') | 'The word "{x}", means'
+    base:  "indistinguishable", is
+    +FV :  "distinguishable", means
+'indistinguishable' (target 'distinguishable') | 'When I think of {x}, I usually think of'
+    base:  the following:\n1. The
+    +FV :  distinguishable. I usually think
+'excellent' (target 'poor') | 'Q: {x}\nA:'
+    base:  Answer: excellent\nYou are
+    +FV :  bad\nB: good\n
+'excellent' (target 'poor') | 'The word "{x}", means'
+    base:  "excellent", in the
+    +FV :  "poor".\n"ex
+'excellent' (target 'poor') | 'When I think of {x}, I usually think of'
+    base:  the following:\nI think of
+    +FV :  the following:\nI think of
+'sunset' (target 'sunrise') | 'Q: {x}\nA:'
+    base:  The answer is B.<|endoftext|>
+    +FV :  sunrise\nQ: sunset\n
+'sunset' (target 'sunrise') | 'The word "{x}", means'
+    base:  "to be" in the
+    +FV :  "sunrise".\nThe word
+'sunset' (target 'sunrise') | 'When I think of {x}, I usually think of'
+    base:  the stars and the moon.
+    +FV :  the stars. When I think
+'cover' (target 'uncover') | 'Q: {x}\nA:'
+    base:  The answer is: 1
+    +FV :  cover\nA: cover\n
+'cover' (target 'uncover') | 'The word "{x}", means'
+    base:  "to be" in the
+    +FV :  "uncover".\nThe word
+'cover' (target 'uncover') | 'When I think of {x}, I usually think of'
+    base:  the following:\n1. The
+    +FV :  a book, but I don
+'bravery' (target 'cowardice') | 'Q: {x}\nA:'
+    base:  bravery\nQ: bravery\n
+    +FV :  cowardice\nQ: bravery
+'bravery' (target 'cowardice') | 'The word "{x}", means'
+    base:  "brave" in the
+    +FV :  "cowardice".\nbr
+'bravery' (target 'cowardice') | 'When I think of {x}, I usually think of'
+    base:  the following:\n1. The
+    +FV :  the opposite of that. When
+'amplify' (target 'diminish') | 'Q: {x}\nA:'
+    base:  amplification\nQ: amplify
+    +FV :  amplify\nQ: deam
+'amplify' (target 'diminish') | 'The word "{x}", means'
+    base:  "to increase".\nThe word
+    +FV :  "to diminish".\nTo the
+'amplify' (target 'diminish') | 'When I think of {x}, I usually think of'
+    base:  a large, powerful, and
+    +FV :  a smaller, more manageable version
+'output' (target 'input') | 'Q: {x}\nA:'
+    base:  The output of the given code
+    +FV :  input\nB: output\n
+'output' (target 'input') | 'The word "{x}", means'
+    base:  "output", "output",
+    +FV :  "input", "input",
+'output' (target 'input') | 'When I think of {x}, I usually think of'
+    base:  the following:\n1. The
+    +FV :  it as a form of input
+'armed' (target 'unarmed') | 'Q: {x}\nA:'
+    base:  armed\nQ: armed\n
+    +FV :  unarmed\nQ: armed\n
+'armed' (target 'unarmed') | 'The word "{x}", means'
+    base:  "armed" in the context
+    +FV :  "unarmed".\nThe word
+'armed' (target 'unarmed') | 'When I think of {x}, I usually think of'
+    base:  armed, I usually think of
+    +FV :  armed, I usually think of

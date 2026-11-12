@@ -1,0 +1,370 @@
+{
+ "args": {
+  "model": "/data/cogreason/models/Qwen2.5-3B",
+  "v1": "/data/cogreason/results/02_rpm_rule_fv/Qwen2.5-3B/v1_K2",
+  "out": "/data/cogreason/results/04_followup_1111/Qwen2.5-3B/EB_missing",
+  "phase": "main",
+  "fmt": "brace",
+  "K": 4,
+  "Ks": "2,4",
+  "seed": 3000,
+  "n_train": 200,
+  "n_valid": 120,
+  "n_test": 200,
+  "alphas": "1,2"
+ },
+ "model": "Qwen2.5-3B",
+ "heads": {
+  "constant": [
+   [
+    25,
+    5
+   ],
+   [
+    28,
+    2
+   ],
+   [
+    25,
+    4
+   ],
+   [
+    25,
+    7
+   ],
+   [
+    25,
+    1
+   ],
+   [
+    33,
+    13
+   ],
+   [
+    20,
+    2
+   ],
+   [
+    32,
+    5
+   ],
+   [
+    25,
+    3
+   ],
+   [
+    20,
+    7
+   ]
+  ],
+  "progression": [
+   [
+    25,
+    1
+   ],
+   [
+    25,
+    5
+   ],
+   [
+    25,
+    3
+   ],
+   [
+    25,
+    4
+   ],
+   [
+    31,
+    5
+   ],
+   [
+    25,
+    0
+   ],
+   [
+    32,
+    7
+   ],
+   [
+    32,
+    9
+   ],
+   [
+    31,
+    7
+   ],
+   [
+    26,
+    12
+   ]
+  ],
+  "distribute_three": [
+   [
+    25,
+    4
+   ],
+   [
+    25,
+    1
+   ],
+   [
+    28,
+    2
+   ],
+   [
+    28,
+    5
+   ],
+   [
+    26,
+    0
+   ],
+   [
+    26,
+    14
+   ],
+   [
+    25,
+    5
+   ],
+   [
+    31,
+    2
+   ],
+   [
+    26,
+    12
+   ],
+   [
+    25,
+    11
+   ]
+  ],
+  "arithmetic": [
+   [
+    26,
+    0
+   ],
+   [
+    31,
+    2
+   ],
+   [
+    32,
+    4
+   ],
+   [
+    20,
+    1
+   ],
+   [
+    25,
+    1
+   ],
+   [
+    26,
+    6
+   ],
+   [
+    28,
+    2
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    8,
+    2
+   ],
+   [
+    20,
+    7
+   ]
+  ],
+  "copy": [
+   [
+    25,
+    1
+   ],
+   [
+    25,
+    5
+   ],
+   [
+    25,
+    4
+   ],
+   [
+    28,
+    2
+   ],
+   [
+    25,
+    0
+   ],
+   [
+    32,
+    5
+   ],
+   [
+    25,
+    3
+   ],
+   [
+    31,
+    2
+   ],
+   [
+    33,
+    13
+   ],
+   [
+    25,
+    2
+   ]
+  ],
+  "missing": [
+   [
+    25,
+    4
+   ],
+   [
+    25,
+    1
+   ],
+   [
+    25,
+    11
+   ],
+   [
+    26,
+    12
+   ],
+   [
+    26,
+    15
+   ],
+   [
+    28,
+    2
+   ],
+   [
+    25,
+    5
+   ],
+   [
+    30,
+    14
+   ],
+   [
+    21,
+    7
+   ],
+   [
+    25,
+    0
+   ]
+  ],
+  "perm3": [
+   [
+    28,
+    2
+   ],
+   [
+    25,
+    4
+   ],
+   [
+    25,
+    1
+   ],
+   [
+    26,
+    0
+   ],
+   [
+    28,
+    5
+   ],
+   [
+    26,
+    12
+   ],
+   [
+    27,
+    1
+   ],
+   [
+    25,
+    0
+   ],
+   [
+    25,
+    5
+   ],
+   [
+    22,
+    11
+   ]
+  ]
+ },
+ "best_layer": {
+  "distribute_three": 25,
+  "constant": 19,
+  "progression": 24,
+  "copy": 27,
+  "missing": 23,
+  "perm3": 25
+ },
+ "norm": {
+  "distribute_three": 35.798954010009766,
+  "constant": 39.61261749267578,
+  "progression": 23.78717041015625,
+  "copy": 42.51188659667969,
+  "missing": 28.49518394470215,
+  "perm3": 30.050647735595703
+ },
+ "valid_full_acc": {
+  "missing": 1.0,
+  "perm3": 1.0
+ },
+ "jaccard": {
+  "constant|progression": 0.25,
+  "constant|distribute_three": 0.25,
+  "constant|copy": 0.5384615384615384,
+  "constant|missing": 0.25,
+  "constant|perm3": 0.25,
+  "distribute_three|progression": 0.25,
+  "distribute_three|missing": 0.42857142857142855,
+  "distribute_three|perm3": 0.5384615384615384,
+  "arithmetic|constant": 0.17647058823529413,
+  "arithmetic|progression": 0.05263157894736842,
+  "arithmetic|distribute_three": 0.25,
+  "arithmetic|copy": 0.17647058823529413,
+  "arithmetic|missing": 0.1111111111111111,
+  "arithmetic|perm3": 0.17647058823529413,
+  "copy|progression": 0.3333333333333333,
+  "copy|distribute_three": 0.3333333333333333,
+  "copy|missing": 0.3333333333333333,
+  "copy|perm3": 0.3333333333333333,
+  "missing|progression": 0.3333333333333333,
+  "missing|perm3": 0.42857142857142855,
+  "perm3|progression": 0.3333333333333333
+ },
+ "cos_cie": {
+  "missing|constant": 0.5516820366292489,
+  "missing|progression": 0.35275764767330586,
+  "missing|distribute_three": 0.806589855966111,
+  "missing|arithmetic": 0.1297609613625636,
+  "missing|copy": 0.6885836157679949,
+  "perm3|constant": 0.5177127727730095,
+  "perm3|progression": 0.4377797762365287,
+  "perm3|distribute_three": 0.8393107741573463,
+  "perm3|arithmetic": 0.2320972903303835,
+  "perm3|copy": 0.5551709399901381
+ },
+ "gpu": "6",
+ "elapsed_s": 312.5949785709381
+}

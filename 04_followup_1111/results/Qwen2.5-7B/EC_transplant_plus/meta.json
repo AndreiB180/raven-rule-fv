@@ -1,0 +1,53 @@
+{
+ "args": {
+  "model": "/data/cogreason/models/Qwen2.5-7B",
+  "out": "/data/cogreason/results/04_followup_1111/Qwen2.5-7B/EC_transplant_plus",
+  "v1": "/data/cogreason/results/02_rpm_rule_fv/Qwen2.5-7B/v1_K2",
+  "v2": "/data/cogreason/results/02_rpm_rule_fv/Qwen2.5-7B/v2_prog_succ",
+  "t2": "/data/cogreason/results/02_rpm_rule_fv/Qwen2.5-7B/ref_v2_transplant",
+  "K": 2,
+  "seed": 3,
+  "n": 100,
+  "n_mean": 100,
+  "alphas": "0.5,1,2,3,4,6"
+ },
+ "model": "Qwen2.5-7B",
+ "check": {
+  "replay_identical": true,
+  "rows_compared": 10200,
+  "top1_equal": 0.9862745098039216,
+  "max_abs_dp": 0.17164109647274012
+ },
+ "layers": {
+  "plus": {
+   "-2": 18,
+   "-1": 19,
+   "1": 18,
+   "2": 19
+  },
+  "prog": {
+   "-2": 20,
+   "-1": 19,
+   "1": 17,
+   "2": 18
+  },
+  "dist3": 18
+ },
+ "norms": {
+  "plus": {
+   "-2": 47.25993347167969,
+   "-1": 39.9502067565918,
+   "1": 39.66395568847656,
+   "2": 38.85960388183594
+  },
+  "prog": {
+   "-2": 33.68755340576172,
+   "-1": 30.539155960083008,
+   "1": 28.443906784057617,
+   "2": 36.494720458984375
+  },
+  "dist3": 32.624149322509766
+ },
+ "gpu": "7",
+ "elapsed_s": 139.79743099212646
+}

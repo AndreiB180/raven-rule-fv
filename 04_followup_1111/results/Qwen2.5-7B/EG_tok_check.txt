@@ -1,0 +1,10 @@
+== Qwen2.5-7B: bos=None; single-token ' word': ['circle', 'square', 'triangle', 'star', 'heart', 'diamond', 'cross', 'oval', 'arrow', 'moon', 'ring', 'cube', 'line', 'dot', 'box']
+   chosen SHAPES ['circle', 'square', 'triangle', 'star', 'heart', 'diamond', 'cross']: all single tokens
+   format named: 1680 prompts checked, 0 fail
+   format pos: 1680 prompts checked, 0 fail
+   format named_cs: 1680 prompts checked, 0 fail
+   format pos_cs: 1680 prompts checked, 0 fail
+   format named_sf: 1680 prompts checked, 0 fail
+   example tokens (named, last 14): ['Ġcolor', 'Ġ', '5', ',', 'Ġshape', 'Ġtriangle', ')', 'Ġ(', 'size', 'Ġ', '1', ',', 'Ġcolor', 'Ġ']
+   example tokens (named, shape query, last 8): ['2', ',', 'Ġcolor', 'Ġ', '2', ',', 'Ġshape', 'Ġsquare']
+   prompt length (tokens, named, K=2): 313 | pos: 214

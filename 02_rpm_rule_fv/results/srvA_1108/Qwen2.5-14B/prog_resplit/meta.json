@@ -1,0 +1,352 @@
+{
+ "args": {
+  "model": "~/cogreason/models/Qwen2.5-14B",
+  "v1": "~/cogreason/results/02_rpm_rule_fv/Qwen2.5-14B/v1_K2",
+  "v2": "~/cogreason/results/02_rpm_rule_fv/Qwen2.5-14B/v2_prog_succ",
+  "out": "~/cogreason/results/02_rpm_rule_fv/Qwen2.5-14B/prog_resplit",
+  "cie": "exact",
+  "K": 2,
+  "split_seed": 11,
+  "seed": 12,
+  "frac": "0.20,0.15",
+  "n_test_d": 50,
+  "n_train": 200,
+  "n_valid": 120,
+  "n_mean": 100,
+  "n_cie": 50,
+  "d_n_train": 120,
+  "d_n_valid": 80,
+  "d_n_cie": 40,
+  "k": 10,
+  "smoke": false
+ },
+ "model": "Qwen2.5-14B",
+ "split_counts": {
+  "-2": {
+   "train": 12,
+   "valid": 9,
+   "test": 39
+  },
+  "-1": {
+   "train": 42,
+   "valid": 32,
+   "test": 136
+  },
+  "+1": {
+   "train": 42,
+   "valid": 32,
+   "test": 136
+  },
+  "+2": {
+   "train": 12,
+   "valid": 9,
+   "test": 39
+  }
+ },
+ "n_test_per_d": {
+  "-2": 39,
+  "-1": 50,
+  "+1": 50,
+  "+2": 39
+ },
+ "best_layer": {
+  "fv:progression": 27,
+  "prog:pooled": 28,
+  "prog:-2": 28,
+  "prog:-2@pooledheads": 28,
+  "prog:-1": 28,
+  "prog:-1@pooledheads": 28,
+  "prog:+1": 28,
+  "prog:+1@pooledheads": 29,
+  "prog:+2": 28,
+  "prog:+2@pooledheads": 28
+ },
+ "heads": {
+  "fv:progression": [
+   [
+    29,
+    29
+   ],
+   [
+    29,
+    26
+   ],
+   [
+    25,
+    39
+   ],
+   [
+    34,
+    24
+   ],
+   [
+    33,
+    9
+   ],
+   [
+    29,
+    27
+   ],
+   [
+    25,
+    35
+   ],
+   [
+    30,
+    28
+   ],
+   [
+    25,
+    27
+   ],
+   [
+    47,
+    24
+   ]
+  ],
+  "prog:pooled": [
+   [
+    34,
+    24
+   ],
+   [
+    29,
+    29
+   ],
+   [
+    29,
+    26
+   ],
+   [
+    25,
+    35
+   ],
+   [
+    25,
+    39
+   ],
+   [
+    33,
+    9
+   ],
+   [
+    29,
+    27
+   ],
+   [
+    30,
+    28
+   ],
+   [
+    25,
+    26
+   ],
+   [
+    31,
+    33
+   ]
+  ],
+  "prog:-2": [
+   [
+    34,
+    24
+   ],
+   [
+    25,
+    35
+   ],
+   [
+    29,
+    29
+   ],
+   [
+    29,
+    26
+   ],
+   [
+    25,
+    39
+   ],
+   [
+    47,
+    31
+   ],
+   [
+    31,
+    33
+   ],
+   [
+    45,
+    10
+   ],
+   [
+    30,
+    28
+   ],
+   [
+    33,
+    5
+   ]
+  ],
+  "prog:-1": [
+   [
+    29,
+    29
+   ],
+   [
+    34,
+    24
+   ],
+   [
+    29,
+    26
+   ],
+   [
+    25,
+    35
+   ],
+   [
+    29,
+    27
+   ],
+   [
+    25,
+    39
+   ],
+   [
+    36,
+    35
+   ],
+   [
+    25,
+    26
+   ],
+   [
+    33,
+    9
+   ],
+   [
+    30,
+    28
+   ]
+  ],
+  "prog:+1": [
+   [
+    29,
+    26
+   ],
+   [
+    34,
+    24
+   ],
+   [
+    29,
+    29
+   ],
+   [
+    25,
+    39
+   ],
+   [
+    33,
+    9
+   ],
+   [
+    25,
+    35
+   ],
+   [
+    33,
+    5
+   ],
+   [
+    30,
+    28
+   ],
+   [
+    29,
+    27
+   ],
+   [
+    25,
+    26
+   ]
+  ],
+  "prog:+2": [
+   [
+    34,
+    24
+   ],
+   [
+    29,
+    29
+   ],
+   [
+    25,
+    35
+   ],
+   [
+    29,
+    26
+   ],
+   [
+    47,
+    32
+   ],
+   [
+    25,
+    39
+   ],
+   [
+    29,
+    27
+   ],
+   [
+    31,
+    33
+   ],
+   [
+    30,
+    28
+   ],
+   [
+    46,
+    34
+   ]
+  ]
+ },
+ "norm": {
+  "fv:progression": 37.466365814208984,
+  "prog:pooled": 35.36039352416992,
+  "prog:-2": 68.67350006103516,
+  "prog:-2@pooledheads": 42.18068313598633,
+  "prog:-1": 40.06898498535156,
+  "prog:-1@pooledheads": 40.25508499145508,
+  "prog:+1": 39.66310501098633,
+  "prog:+1@pooledheads": 36.789527893066406,
+  "prog:+2": 44.66682434082031,
+  "prog:+2@pooledheads": 41.238651275634766
+ },
+ "frozen_layers": {
+  "fv:constant": 33,
+  "fv:distribute_three": 33,
+  "fv:arithmetic": 39,
+  "fv:copy": 33,
+  "fv:progression_orig": 28
+ },
+ "frozen_norm": {
+  "fv:constant": 38.73371505737305,
+  "fv:distribute_three": 41.093318939208984,
+  "fv:arithmetic": 16.45024299621582,
+  "fv:copy": 44.773250579833984,
+  "fv:progression_orig": 67.93244171142578
+ },
+ "orig_overlap": {
+  "v1_trainvalid_queries": 218,
+  "v2_trainvalid_queries": 373,
+  "test_in_v1": 86,
+  "test_in_v2": 141
+ },
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "elapsed_s": 5404.366147518158
+}

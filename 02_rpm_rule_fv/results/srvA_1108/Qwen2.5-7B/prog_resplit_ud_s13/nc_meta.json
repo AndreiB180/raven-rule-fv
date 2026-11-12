@@ -1,0 +1,32 @@
+{
+ "args": {
+  "model": "~/cogreason/models/Qwen2.5-7B",
+  "v1": "~/cogreason/results/02_rpm_rule_fv/Qwen2.5-7B/v1_K2",
+  "v2": "~/cogreason/results/02_rpm_rule_fv/Qwen2.5-7B/v2_prog_succ",
+  "out": "~/cogreason/results/02_rpm_rule_fv/Qwen2.5-7B/prog_resplit_ud_s13",
+  "cie": "exact",
+  "K": 2,
+  "split_seed": 11,
+  "seed": 13,
+  "frac": "0.20,0.15",
+  "n_test_d": 50,
+  "n_train": 200,
+  "n_valid": 120,
+  "n_mean": 100,
+  "n_cie": 50,
+  "d_n_train": 120,
+  "d_n_valid": 80,
+  "d_n_cie": 40,
+  "k": 10,
+  "smoke": false,
+  "v1_shots": "uniform_d",
+  "data_only": false,
+  "no_cue_shots": true,
+  "from_state": "~/cogreason/results/02_rpm_rule_fv/Qwen2.5-7B/prog_resplit_ud_s13/resplit_state.pt"
+ },
+ "model": "Qwen2.5-7B",
+ "check_max_abs_delta_logp": 1.7763568394002505e-15,
+ "n_rows_nc": 8010,
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "elapsed_s": 77.6636381149292
+}

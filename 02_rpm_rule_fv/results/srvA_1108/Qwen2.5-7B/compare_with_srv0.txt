@@ -1,0 +1,24 @@
+v1 extracted: old ['constant', 'progression', 'distribute_three', 'copy'] | new ['constant', 'progression', 'distribute_three', 'copy']
+v1 best layer: old {'constant': 19, 'progression': 16, 'distribute_three': 18, 'copy': 19} | new {'constant': 19, 'progression': 16, 'distribute_three': 18, 'copy': 19}
+v1 top-10 heads identical (same order): {'constant': True, 'progression': True, 'distribute_three': True, 'copy': True}
+v1 shared heads identical: True
+v1 FV norm old/new: constant 30.223/30.223, progression 29.135/29.135, distribute_three 32.624/32.624, copy 31.762/31.762
+v1 gpu: old NVIDIA A100-PCIE-40GB | new NVIDIA A100-SXM4-80GB; elapsed old 29.5 min | new 42.9 min
+  v1_K2/behavior.csv full: rows 11, unmatched 0, differ 0, max |diff| 0.0000
+  v1_K2/behavior.csv corrupted: rows 11, unmatched 0, differ 0, max |diff| 0.0000
+  v1_K2/behavior.csv zero: rows 11, unmatched 0, differ 0, max |diff| 0.0000
+  v1_K2/recovery.csv acc: rows 45, unmatched 0, differ 0, max |diff| 0.0000
+  v1_K2/layer_sweep.csv valid_acc: rows 336, unmatched 0, differ 0, max |diff| 0.0000
+  v1_K2/ambiguous.csv rate_rule: rows 72, unmatched 0, differ 0, max |diff| 0.0000
+  v1_K2/ambiguous.csv rate_alt: rows 72, unmatched 0, differ 0, max |diff| 0.0000
+  v1_K2/transplant_dose.csv rate_alt: rows 35, unmatched 0, differ 0, max |diff| 0.0000
+  v1_K2/transplant_dose.csv p_alt_mean: rows 35, unmatched 0, differ 0, max |diff| 0.0000
+v2 best layer differs for: []
+v2 heads differ for: []
+  v2_prog_succ/behavior.csv full: rows 8, unmatched 0, differ 0, max |diff| 0.0000
+  v2_prog_succ/behavior.csv corrupted: rows 8, unmatched 0, differ 0, max |diff| 0.0000
+  v2_prog_succ/behavior.csv zero: rows 8, unmatched 0, differ 0, max |diff| 0.0000
+  v2_prog_succ/cross.csv acc: rows 576, unmatched 0, differ 0, max |diff| 0.0000
+  v2_prog_succ/transplant.csv rate_prog: rows 60, unmatched 0, differ 0, max |diff| 0.0000
+  v2_prog_succ/transplant.csv rate_dist3: rows 60, unmatched 0, differ 0, max |diff| 0.0000
+  v2_prog_succ/layer_sweep.csv valid_acc: rows 392, unmatched 0, differ 0, max |diff| 0.0000

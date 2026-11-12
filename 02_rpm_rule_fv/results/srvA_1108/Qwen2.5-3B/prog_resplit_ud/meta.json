@@ -1,0 +1,359 @@
+{
+ "args": {
+  "model": "~/cogreason/models/Qwen2.5-3B",
+  "v1": "~/cogreason/results/02_rpm_rule_fv/Qwen2.5-3B/v1_K2",
+  "v2": "~/cogreason/results/02_rpm_rule_fv/Qwen2.5-3B/v2_prog_succ",
+  "out": "~/cogreason/results/02_rpm_rule_fv/Qwen2.5-3B/prog_resplit_ud",
+  "cie": "exact",
+  "K": 2,
+  "split_seed": 11,
+  "seed": 12,
+  "frac": "0.20,0.15",
+  "n_test_d": 50,
+  "n_train": 200,
+  "n_valid": 120,
+  "n_mean": 100,
+  "n_cie": 50,
+  "d_n_train": 120,
+  "d_n_valid": 80,
+  "d_n_cie": 40,
+  "k": 10,
+  "smoke": false,
+  "v1_shots": "uniform_d",
+  "data_only": false
+ },
+ "model": "Qwen2.5-3B",
+ "split_counts": {
+  "-2": {
+   "train": 12,
+   "valid": 9,
+   "test": 39
+  },
+  "-1": {
+   "train": 42,
+   "valid": 32,
+   "test": 136
+  },
+  "+1": {
+   "train": 42,
+   "valid": 32,
+   "test": 136
+  },
+  "+2": {
+   "train": 12,
+   "valid": 9,
+   "test": 39
+  }
+ },
+ "v1_shot_absd2_share": {
+  "train": 0.4775,
+  "valid": 0.5333333333333333,
+  "test": 0.48314606741573035
+ },
+ "n_test_per_d": {
+  "-2": 39,
+  "-1": 50,
+  "+1": 50,
+  "+2": 39
+ },
+ "best_layer": {
+  "fv:progression": 24,
+  "prog:pooled": 24,
+  "prog:-2": 25,
+  "prog:-2@pooledheads": 24,
+  "prog:-1": 24,
+  "prog:-1@pooledheads": 25,
+  "prog:+1": 24,
+  "prog:+1@pooledheads": 24,
+  "prog:+2": 24,
+  "prog:+2@pooledheads": 24
+ },
+ "heads": {
+  "fv:progression": [
+   [
+    25,
+    3
+   ],
+   [
+    25,
+    1
+   ],
+   [
+    25,
+    0
+   ],
+   [
+    25,
+    4
+   ],
+   [
+    25,
+    5
+   ],
+   [
+    32,
+    7
+   ],
+   [
+    22,
+    14
+   ],
+   [
+    26,
+    0
+   ],
+   [
+    25,
+    11
+   ],
+   [
+    26,
+    12
+   ]
+  ],
+  "prog:pooled": [
+   [
+    25,
+    5
+   ],
+   [
+    25,
+    1
+   ],
+   [
+    25,
+    4
+   ],
+   [
+    26,
+    12
+   ],
+   [
+    25,
+    3
+   ],
+   [
+    32,
+    7
+   ],
+   [
+    28,
+    2
+   ],
+   [
+    25,
+    2
+   ],
+   [
+    25,
+    7
+   ],
+   [
+    20,
+    7
+   ]
+  ],
+  "prog:-2": [
+   [
+    25,
+    1
+   ],
+   [
+    25,
+    5
+   ],
+   [
+    32,
+    7
+   ],
+   [
+    31,
+    7
+   ],
+   [
+    27,
+    1
+   ],
+   [
+    26,
+    12
+   ],
+   [
+    25,
+    3
+   ],
+   [
+    24,
+    4
+   ],
+   [
+    25,
+    15
+   ],
+   [
+    26,
+    13
+   ]
+  ],
+  "prog:-1": [
+   [
+    25,
+    1
+   ],
+   [
+    25,
+    5
+   ],
+   [
+    25,
+    4
+   ],
+   [
+    26,
+    12
+   ],
+   [
+    32,
+    7
+   ],
+   [
+    31,
+    5
+   ],
+   [
+    28,
+    2
+   ],
+   [
+    25,
+    2
+   ],
+   [
+    20,
+    1
+   ],
+   [
+    20,
+    7
+   ]
+  ],
+  "prog:+1": [
+   [
+    25,
+    4
+   ],
+   [
+    25,
+    5
+   ],
+   [
+    25,
+    1
+   ],
+   [
+    26,
+    12
+   ],
+   [
+    25,
+    7
+   ],
+   [
+    25,
+    3
+   ],
+   [
+    28,
+    2
+   ],
+   [
+    25,
+    0
+   ],
+   [
+    20,
+    2
+   ],
+   [
+    28,
+    6
+   ]
+  ],
+  "prog:+2": [
+   [
+    25,
+    5
+   ],
+   [
+    25,
+    3
+   ],
+   [
+    26,
+    0
+   ],
+   [
+    32,
+    7
+   ],
+   [
+    20,
+    1
+   ],
+   [
+    26,
+    9
+   ],
+   [
+    20,
+    7
+   ],
+   [
+    25,
+    2
+   ],
+   [
+    34,
+    13
+   ],
+   [
+    27,
+    3
+   ]
+  ]
+ },
+ "norm": {
+  "fv:progression": 24.224699020385742,
+  "prog:pooled": 24.91725730895996,
+  "prog:-2": 26.025333404541016,
+  "prog:-2@pooledheads": 30.414798736572266,
+  "prog:-1": 27.26763916015625,
+  "prog:-1@pooledheads": 29.452449798583984,
+  "prog:+1": 30.284221649169922,
+  "prog:+1@pooledheads": 28.212127685546875,
+  "prog:+2": 28.233261108398438,
+  "prog:+2@pooledheads": 31.127288818359375
+ },
+ "frozen_layers": {
+  "fv:constant": 19,
+  "fv:distribute_three": 25,
+  "fv:arithmetic": 6,
+  "fv:copy": 27,
+  "fv:progression_orig": 24
+ },
+ "frozen_norm": {
+  "fv:constant": 39.61261749267578,
+  "fv:distribute_three": 35.798954010009766,
+  "fv:arithmetic": 23.58888053894043,
+  "fv:copy": 42.51188659667969,
+  "fv:progression_orig": 23.78717041015625
+ },
+ "orig_overlap": {
+  "v1_trainvalid_queries": 218,
+  "v2_trainvalid_queries": 373,
+  "test_in_v1": 88,
+  "test_in_v2": 138
+ },
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "elapsed_s": 585.3862459659576
+}

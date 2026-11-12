@@ -1,0 +1,22 @@
+{
+ "args": {
+  "model": "/data/cogreason/models/Qwen2.5-14B",
+  "out": "/data/cogreason/results/04_followup_1111/Qwen2.5-14B/R5_transplant_ablate",
+  "v1": "/data/cogreason/results/02_rpm_rule_fv/Qwen2.5-14B/v1_K2",
+  "v2": "/data/cogreason/results/02_rpm_rule_fv/Qwen2.5-14B/v2_prog_succ",
+  "t2": "/data/cogreason/results/02_rpm_rule_fv/Qwen2.5-14B/ref_v2_transplant",
+  "seed": 5000,
+  "n_mean": 100,
+  "n_donor": 16,
+  "n_rand": 5
+ },
+ "model": "Qwen2.5-14B",
+ "n_heads": [
+  15,
+  16,
+  17,
+  18
+ ],
+ "gpu": "7",
+ "elapsed_s": 80.3902530670166
+}

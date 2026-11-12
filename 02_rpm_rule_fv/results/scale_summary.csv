@@ -1,0 +1,47 @@
+,3B,7B,14B,32B
+full acc constant,1.0,1.0,1.0,1.0
+full acc progression,0.9,0.985,0.99,1.0
+full acc distribute_three,1.0,1.0,1.0,1.0
+full acc arithmetic,0.35,0.27,0.37,0.365
+constant: none,0.005,0.02,0.03,0.015
+constant: own FV,0.99,0.9,0.795,0.105
+"constant: own FV, shared heads",0.985,0.9,0.715,0.425
+constant: random heads,0.006666666666666667,0.045000000000000005,0.035,0.015
+constant: best other vector,0.015,0.105,0.075,0.03
+distribute_three: none,0.225,0.455,0.395,0.415
+distribute_three: own FV,0.87,0.86,0.86,0.79
+"distribute_three: own FV, shared heads",0.835,0.895,0.855,0.785
+distribute_three: random heads,0.22999999999999998,0.44999999999999996,0.40833333333333327,0.40499999999999997
+distribute_three: best other vector,0.425,0.705,0.5,0.56
+progression: none,0.1777777777777777,0.299492385786802,0.2878787878787879,0.285
+progression: own FV,0.3111111111111111,0.4720812182741117,0.3939393939393939,0.32
+"progression: own FV, shared heads",0.3,0.4010152284263959,0.3838383838383838,0.32
+progression: random heads,0.1944444444444444,0.3045685279187817,0.2828282828282828,0.28
+progression: best other vector,0.2333333333333333,0.3451776649746192,0.3484848484848485,0.335
+constant: copy FV,0.835,0.455,0.565,0.185
+prog by d: own (mean of 4 d),0.6348712790200826,0.8269432773109243,0.9270133053221289,0.8520833333333333
+prog by d: pooled vector (mean of 4 d),0.30149492000189904,0.553186274509804,0.4992121848739496,0.49999999999999994
+prog by d: none (mean of 4 d),0.15928494279067557,0.22356442577030805,0.20903361344537813,0.2270833333333333
+"+k vector -> prog, same d (mean)",0.8055464558704837,0.6244397759103641,0.7082457983193278,0.5125000000000001
+"prog vector -> +k, same k (mean)",0.8667075527802557,0.8969279661016949,0.9875,0.9125000000000001
+"prog vector -> +k, other k (mean)",0.1712985677470512,0.17013888888888884,0.11696319770846188,0.25416666666666665
+transplant greyed: +dist3 a=2 -> dist3,0.99,0.97,0.95,0.89
+transplant greyed: +prog a=3 -> prog,0.86,0.86,0.84,0.86
+transplant greyed: random a=3 -> prog,0.08,0.17,0.11,0.12
+transplant K=2: head swap a=0.5 -> prog,1.0,0.99,0.55,0.38
+transplant K=2: head swap a=2 -> prog,0.96,1.0,1.0,1.0
+transplant K=2: best head swap -> prog,1.0,1.0,1.0,1.0
+"transplant K=2: swap const means (ctrl, max)",0.0,0.0,0.03,0.0
+"transplant K=2: random heads (ctrl, max over a<=4)",0.03,0.0,0.0,0.0
+transplant K=2: best diff vector -> prog,0.87,0.94,0.97,0.99
+transplant K=2: +prog a=6 -> prog,0.6,0.86,0.61,0.84
+VoE swap a=0.5: prog fill more surprising,0.0,0.01,0.43,0.61
+VoE swap a=2: prog fill more surprising,0.0,0.0,0.0,0.0
+"VoE swap a=2: median bits, dist3 fill / prog fill",11.0 / 0.0,9.1 / 0.0,7.2 / 0.1,6.3 / 0.1
+"VoE none: median bits, dist3 fill / prog fill",0.0 / 12.5,0.0 / 12.4,0.0 / 12.1,0.0 / 13.3
+k sweep constant: k=10 / 20 / 80,0.97 / 1.00 / 1.00,0.81 / 0.95 / 0.97,0.77 / 0.91 / 0.96,0.07 / 0.51 / 0.63
+k sweep copy: k=10 / 20 / 80,0.79 / 0.95 / 0.99,0.01 / 0.31 / 0.96,0.08 / 0.63 / 0.81,0.00 / 0.54 / 0.75
+k sweep distribute_three: k=10 / 20 / 80,0.89 / 0.91 / 0.97,0.85 / 0.87 / 0.89,0.79 / 0.87 / 0.95,0.81 / 0.81 / 0.95
+constant: layer where final token >= 0.5,22/36 (0.61),17/28 (0.61),29/48 (0.60),47/64 (0.73)
+progression: layer where final token >= 0.5,25/36 (0.69),20/28 (0.71),31/48 (0.65),47/64 (0.73)
+distribute_three: layer where final token >= 0.5,25/36 (0.69),18/28 (0.64),29/48 (0.60),47/64 (0.73)

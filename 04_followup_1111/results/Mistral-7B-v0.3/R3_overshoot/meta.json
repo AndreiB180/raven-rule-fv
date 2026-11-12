@@ -1,0 +1,89 @@
+{
+ "args": {
+  "model": "/data/cogreason/models/Mistral-7B-v0.3",
+  "out": "/data/cogreason/results/04_followup_1111/Mistral-7B-v0.3/R3_overshoot",
+  "v1": "/data/cogreason/results/04_followup_1111/Mistral-7B-v0.3/v1_K2",
+  "v2": "/data/cogreason/results/04_followup_1111/Mistral-7B-v0.3/v2_prog_succ",
+  "t2": "/data/cogreason/results/04_followup_1111/Mistral-7B-v0.3/v2_transplant",
+  "alphas": "1,2,3,4",
+  "f2": true,
+  "pm2": false,
+  "seed_f2": 1100,
+  "seed_pm2": 3200,
+  "n_f2": 120,
+  "n_pm2": 60
+ },
+ "model": "Mistral-7B-v0.3",
+ "rules": {
+  "prog:-2": {
+   "layer": 13,
+   "norm": 2.554032802581787,
+   "median_layer_others": 13.0,
+   "median_norm_others": 3.6540896892547607,
+   "L": null,
+   "N": null
+  },
+  "prog:-1": {
+   "layer": 13,
+   "norm": 3.5359010696411133,
+   "median_layer_others": 13.0,
+   "median_norm_others": 3.6540896892547607,
+   "L": null,
+   "N": null
+  },
+  "prog:+1": {
+   "layer": 3,
+   "norm": 3.6540896892547607,
+   "median_layer_others": 13.0,
+   "median_norm_others": 3.5359010696411133,
+   "L": 13,
+   "N": null,
+   "L_valid_acc": 0.8875,
+   "orig_valid_acc": 0.95
+  },
+  "prog:+2": {
+   "layer": 14,
+   "norm": 3.8471016883850098,
+   "median_layer_others": 13.0,
+   "median_norm_others": 3.5359010696411133,
+   "L": null,
+   "N": null
+  },
+  "plus:-2": {
+   "layer": 13,
+   "norm": 4.360796928405762,
+   "median_layer_others": 13.0,
+   "median_norm_others": 3.5021579265594482,
+   "L": null,
+   "N": null
+  },
+  "plus:-1": {
+   "layer": 13,
+   "norm": 3.495715618133545,
+   "median_layer_others": 13.0,
+   "median_norm_others": 3.9144182205200195,
+   "L": null,
+   "N": null
+  },
+  "plus:+1": {
+   "layer": 4,
+   "norm": 3.5021579265594482,
+   "median_layer_others": 13.0,
+   "median_norm_others": 3.9144182205200195,
+   "L": 13,
+   "N": null,
+   "L_valid_acc": 0.9375,
+   "orig_valid_acc": 0.9375
+  },
+  "plus:+2": {
+   "layer": 13,
+   "norm": 3.9144182205200195,
+   "median_layer_others": 13.0,
+   "median_norm_others": 3.5021579265594482,
+   "L": null,
+   "N": null
+  }
+ },
+ "gpu": "4",
+ "elapsed_s": 345.1060154438019
+}

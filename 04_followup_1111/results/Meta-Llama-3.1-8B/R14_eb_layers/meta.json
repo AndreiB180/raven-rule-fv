@@ -1,0 +1,35 @@
+{
+ "args": {
+  "model": "/data/cogreason/models/Meta-Llama-3.1-8B",
+  "v1": "/data/cogreason/results/02_rpm_rule_fv/Meta-Llama-3.1-8B/v1_K2",
+  "eb": "/data/cogreason/results/04_followup_1111/Meta-Llama-3.1-8B/EB_missing",
+  "out": "/data/cogreason/results/04_followup_1111/Meta-Llama-3.1-8B/R14_eb_layers",
+  "seed": 3100,
+  "n": 200
+ },
+ "model": "Meta-Llama-3.1-8B",
+ "own_layer": {
+  "distribute_three": 16,
+  "constant": 16,
+  "progression": 14,
+  "copy": 17,
+  "missing": 12,
+  "perm3": 14
+ },
+ "norm": {
+  "distribute_three": 7.340861797332764,
+  "constant": 5.741492748260498,
+  "progression": 5.491692066192627,
+  "copy": 6.975113868713379,
+  "missing": 7.755585670471191,
+  "perm3": 6.972954750061035
+ },
+ "centre": {
+  "distribute_three": 16,
+  "perm3": 14,
+  "perm3A": 14,
+  "perm3C": 14
+ },
+ "gpu": "6",
+ "elapsed_s": 283.3708829879761
+}

@@ -1,0 +1,85 @@
+{
+ "args": {
+  "model": "/data/cogreason/models/Meta-Llama-3.1-8B",
+  "out": "/data/cogreason/results/04_followup_1111/Meta-Llama-3.1-8B/R3_overshoot",
+  "v1": "/data/cogreason/results/02_rpm_rule_fv/Meta-Llama-3.1-8B/v1_K2",
+  "v2": "/data/cogreason/results/02_rpm_rule_fv/Meta-Llama-3.1-8B/v2_prog_succ",
+  "t2": "/data/cogreason/results/02_rpm_rule_fv/Meta-Llama-3.1-8B/ref_v2_transplant",
+  "alphas": "1,2,3,4",
+  "f2": true,
+  "pm2": false,
+  "seed_f2": 1100,
+  "seed_pm2": 3200,
+  "n_f2": 120,
+  "n_pm2": 60
+ },
+ "model": "Meta-Llama-3.1-8B",
+ "rules": {
+  "prog:-2": {
+   "layer": 14,
+   "norm": 6.414957046508789,
+   "median_layer_others": 14.0,
+   "median_norm_others": 6.206984519958496,
+   "L": null,
+   "N": null
+  },
+  "prog:-1": {
+   "layer": 14,
+   "norm": 6.072487831115723,
+   "median_layer_others": 14.0,
+   "median_norm_others": 6.358549118041992,
+   "L": null,
+   "N": null
+  },
+  "prog:+1": {
+   "layer": 14,
+   "norm": 6.358549118041992,
+   "median_layer_others": 14.0,
+   "median_norm_others": 6.206984519958496,
+   "L": null,
+   "N": null
+  },
+  "prog:+2": {
+   "layer": 14,
+   "norm": 6.206984519958496,
+   "median_layer_others": 14.0,
+   "median_norm_others": 6.358549118041992,
+   "L": null,
+   "N": null
+  },
+  "plus:-2": {
+   "layer": 14,
+   "norm": 6.5884599685668945,
+   "median_layer_others": 12.0,
+   "median_norm_others": 16.629117965698242,
+   "L": null,
+   "N": null
+  },
+  "plus:-1": {
+   "layer": 15,
+   "norm": 6.383939266204834,
+   "median_layer_others": 12.0,
+   "median_norm_others": 16.629117965698242,
+   "L": null,
+   "N": null
+  },
+  "plus:+1": {
+   "layer": 12,
+   "norm": 17.999177932739258,
+   "median_layer_others": 14.0,
+   "median_norm_others": 6.5884599685668945,
+   "L": null,
+   "N": 0.3660422711074455
+  },
+  "plus:+2": {
+   "layer": 11,
+   "norm": 16.629117965698242,
+   "median_layer_others": 14.0,
+   "median_norm_others": 6.5884599685668945,
+   "L": null,
+   "N": 0.39620020629820885
+  }
+ },
+ "gpu": "5",
+ "elapsed_s": 321.27732157707214
+}

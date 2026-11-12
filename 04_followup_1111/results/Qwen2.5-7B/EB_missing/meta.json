@@ -1,0 +1,320 @@
+{
+ "args": {
+  "model": "/data/cogreason/models/Qwen2.5-7B",
+  "v1": "/data/cogreason/results/02_rpm_rule_fv/Qwen2.5-7B/v1_K2",
+  "out": "/data/cogreason/results/04_followup_1111/Qwen2.5-7B/EB_missing",
+  "phase": "main",
+  "fmt": "brace",
+  "K": 4,
+  "Ks": "2,4",
+  "seed": 3000,
+  "n_train": 200,
+  "n_valid": 120,
+  "n_test": 200,
+  "alphas": "1,2"
+ },
+ "model": "Qwen2.5-7B",
+ "heads": {
+  "constant": [
+   [
+    20,
+    9
+   ],
+   [
+    16,
+    13
+   ],
+   [
+    14,
+    0
+   ],
+   [
+    20,
+    8
+   ],
+   [
+    22,
+    3
+   ],
+   [
+    17,
+    8
+   ],
+   [
+    25,
+    26
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    21,
+    20
+   ],
+   [
+    27,
+    0
+   ]
+  ],
+  "progression": [
+   [
+    17,
+    10
+   ],
+   [
+    20,
+    9
+   ],
+   [
+    17,
+    15
+   ],
+   [
+    16,
+    13
+   ],
+   [
+    18,
+    23
+   ],
+   [
+    18,
+    10
+   ],
+   [
+    17,
+    8
+   ],
+   [
+    27,
+    24
+   ],
+   [
+    17,
+    19
+   ],
+   [
+    17,
+    13
+   ]
+  ],
+  "distribute_three": [
+   [
+    20,
+    1
+   ],
+   [
+    20,
+    9
+   ],
+   [
+    16,
+    13
+   ],
+   [
+    20,
+    8
+   ],
+   [
+    21,
+    20
+   ],
+   [
+    18,
+    23
+   ],
+   [
+    24,
+    24
+   ],
+   [
+    17,
+    19
+   ],
+   [
+    20,
+    5
+   ],
+   [
+    20,
+    3
+   ]
+  ],
+  "copy": [
+   [
+    20,
+    9
+   ],
+   [
+    27,
+    0
+   ],
+   [
+    24,
+    24
+   ],
+   [
+    22,
+    0
+   ],
+   [
+    26,
+    25
+   ],
+   [
+    25,
+    26
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    23,
+    10
+   ],
+   [
+    22,
+    5
+   ],
+   [
+    23,
+    14
+   ]
+  ],
+  "missing": [
+   [
+    18,
+    23
+   ],
+   [
+    20,
+    9
+   ],
+   [
+    27,
+    24
+   ],
+   [
+    17,
+    15
+   ],
+   [
+    20,
+    8
+   ],
+   [
+    17,
+    19
+   ],
+   [
+    20,
+    11
+   ],
+   [
+    16,
+    13
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    20,
+    1
+   ]
+  ],
+  "perm3": [
+   [
+    20,
+    1
+   ],
+   [
+    16,
+    13
+   ],
+   [
+    18,
+    23
+   ],
+   [
+    21,
+    20
+   ],
+   [
+    20,
+    8
+   ],
+   [
+    20,
+    9
+   ],
+   [
+    18,
+    9
+   ],
+   [
+    17,
+    19
+   ],
+   [
+    20,
+    3
+   ],
+   [
+    18,
+    20
+   ]
+  ]
+ },
+ "best_layer": {
+  "distribute_three": 18,
+  "constant": 19,
+  "progression": 16,
+  "copy": 19,
+  "missing": 17,
+  "perm3": 18
+ },
+ "norm": {
+  "distribute_three": 32.624149322509766,
+  "constant": 30.222633361816406,
+  "progression": 29.134706497192383,
+  "copy": 31.762422561645508,
+  "missing": 30.655363082885742,
+  "perm3": 28.96727752685547
+ },
+ "valid_full_acc": {
+  "missing": 1.0,
+  "perm3": 1.0
+ },
+ "jaccard": {
+  "constant|progression": 0.25,
+  "constant|distribute_three": 0.25,
+  "constant|copy": 0.25,
+  "constant|missing": 0.25,
+  "constant|perm3": 0.25,
+  "distribute_three|progression": 0.25,
+  "distribute_three|missing": 0.42857142857142855,
+  "distribute_three|perm3": 0.6666666666666666,
+  "copy|progression": 0.1111111111111111,
+  "copy|distribute_three": 0.1111111111111111,
+  "copy|missing": 0.1111111111111111,
+  "copy|perm3": 0.05263157894736842,
+  "missing|progression": 0.5384615384615384,
+  "missing|perm3": 0.42857142857142855,
+  "perm3|progression": 0.25
+ },
+ "cos_cie": {
+  "missing|constant": 0.40006834544177294,
+  "missing|progression": 0.35155201520126733,
+  "missing|distribute_three": 0.5697562955181187,
+  "missing|copy": -0.20405516210796396,
+  "perm3|constant": 0.4377905328046385,
+  "perm3|progression": 0.27726140422066503,
+  "perm3|distribute_three": 0.8933242597754887,
+  "perm3|copy": 0.09529079644357495
+ },
+ "gpu": "6",
+ "elapsed_s": 649.0537846088409
+}

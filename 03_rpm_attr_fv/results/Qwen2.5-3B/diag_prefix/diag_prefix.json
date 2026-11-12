@@ -1,0 +1,44 @@
+{
+ "n_prompts": 3,
+ "vec_norm": 23.536510467529297,
+ "cie_fp32_max": 0.06962937116622925,
+ "cie_fp32_mean_abs": 0.0011032619513571262,
+ "lp:  bf16 whole vs fp32": {
+  "max_abs": 0.18353652954101562,
+  "mean_abs": 0.033297158777713776,
+  "r": 0.9999886045097952
+ },
+ "lp:  bf16 prefix vs fp32": {
+  "max_abs": 0.15331649780273438,
+  "mean_abs": 0.033848751336336136,
+  "r": 0.9999886387640573
+ },
+ "lp:  fp32 prefix vs fp32 whole": {
+  "max_abs": 0.0001068115234375,
+  "mean_abs": 2.5142640879494138e-05,
+  "r": 0.9999999999948948
+ },
+ "cie: bf16 whole vs fp32": {
+  "max_abs": 0.01935979723930359,
+  "mean_abs": 0.005153905134648085,
+  "r": 0.4806550488184598
+ },
+ "cie: bf16 prefix vs fp32": {
+  "max_abs": 0.01631796360015869,
+  "mean_abs": 0.0035645724274218082,
+  "r": 0.5759801595405033
+ },
+ "cie: fp32 prefix vs fp32 whole": {
+  "max_abs": 1.8134713172912598e-05,
+  "mean_abs": 4.98598183185095e-06,
+  "r": 0.999999225041332
+ },
+ "cie: bf16 prefix vs bf16 whole": {
+  "max_abs": 0.025622710585594177,
+  "mean_abs": 0.005802169442176819,
+  "r": 0.45816112863605696
+ },
+ "top10 overlap with fp32 whole: bf16 cie_slow": 0.6,
+ "top10 overlap with fp32 whole: bf16 cie_fast": 0.8,
+ "top10 overlap with fp32 whole: fp32 cie_fast": 1.0
+}

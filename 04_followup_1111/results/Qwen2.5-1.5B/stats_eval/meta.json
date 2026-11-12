@@ -1,0 +1,87 @@
+{
+ "args": {
+  "model": "/data/cogreason/models/Qwen2.5-1.5B",
+  "v1": "/data/cogreason/results/04_followup_1111/Qwen2.5-1.5B/v1_K2",
+  "v2": "/data/cogreason/results/04_followup_1111/Qwen2.5-1.5B/v2_prog_succ",
+  "out": "/data/cogreason/results/04_followup_1111/Qwen2.5-1.5B/stats_eval",
+  "antonym_fv": "",
+  "n_rule": 200,
+  "n_prog": 120,
+  "seed": 1000,
+  "only": "v1,v2",
+  "headsel_state": "",
+  "headsel_rule": "constant",
+  "headsel_ks": "10,80"
+ },
+ "model": "Qwen2.5-1.5B",
+ "items": [
+  {
+   "task": "v1",
+   "target": "constant",
+   "n": 200
+  },
+  {
+   "task": "v1",
+   "target": "progression",
+   "n": 200
+  },
+  {
+   "task": "v1",
+   "target": "distribute_three",
+   "n": 200
+  },
+  {
+   "task": "v1",
+   "target": "arithmetic",
+   "n": 200
+  },
+  {
+   "task": "v1",
+   "target": "copy",
+   "n": 200
+  }
+ ],
+ "shared_heads": [
+  [
+   19,
+   0
+  ],
+  [
+   19,
+   2
+  ],
+  [
+   19,
+   5
+  ],
+  [
+   17,
+   6
+  ],
+  [
+   19,
+   11
+  ],
+  [
+   19,
+   1
+  ],
+  [
+   19,
+   9
+  ],
+  [
+   19,
+   3
+  ],
+  [
+   18,
+   9
+  ],
+  [
+   22,
+   0
+  ]
+ ],
+ "headsel": []
+}

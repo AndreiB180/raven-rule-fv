@@ -1,0 +1,8 @@
+{
+ "model": "/data/cogreason/models/Qwen2.5-3B",
+ "out": "/data/cogreason/results/02_rpm_rule_fv/behavior",
+ "shots": "0,1,2,4",
+ "n": 200,
+ "n_amb": 100,
+ "seed": 0
+}

@@ -1,0 +1,85 @@
+{
+ "args": {
+  "model": "/data/cogreason/models/Qwen2.5-3B",
+  "out": "/data/cogreason/results/04_followup_1111/Qwen2.5-3B/R3_overshoot",
+  "v1": "/data/cogreason/results/02_rpm_rule_fv/Qwen2.5-3B/v1_K2",
+  "v2": "/data/cogreason/results/02_rpm_rule_fv/Qwen2.5-3B/v2_prog_succ",
+  "t2": "/data/cogreason/results/02_rpm_rule_fv/Qwen2.5-3B/ref_v2_transplant",
+  "alphas": "1,2,3,4",
+  "f2": false,
+  "pm2": true,
+  "seed_f2": 1100,
+  "seed_pm2": 3200,
+  "n_f2": 120,
+  "n_pm2": 60
+ },
+ "model": "Qwen2.5-3B",
+ "rules": {
+  "prog:-2": {
+   "layer": 25,
+   "norm": 22.820703506469727,
+   "median_layer_others": 24.0,
+   "median_norm_others": 31.59703826904297,
+   "L": null,
+   "N": null
+  },
+  "prog:-1": {
+   "layer": 24,
+   "norm": 31.59703826904297,
+   "median_layer_others": 24.0,
+   "median_norm_others": 30.42270278930664,
+   "L": null,
+   "N": null
+  },
+  "prog:+1": {
+   "layer": 24,
+   "norm": 30.42270278930664,
+   "median_layer_others": 24.0,
+   "median_norm_others": 31.59703826904297,
+   "L": null,
+   "N": null
+  },
+  "prog:+2": {
+   "layer": 24,
+   "norm": 32.101104736328125,
+   "median_layer_others": 24.0,
+   "median_norm_others": 30.42270278930664,
+   "L": null,
+   "N": null
+  },
+  "plus:-2": {
+   "layer": 24,
+   "norm": 34.4310302734375,
+   "median_layer_others": 24.0,
+   "median_norm_others": 31.21991729736328,
+   "L": null,
+   "N": null
+  },
+  "plus:-1": {
+   "layer": 24,
+   "norm": 31.21991729736328,
+   "median_layer_others": 24.0,
+   "median_norm_others": 32.0192985534668,
+   "L": null,
+   "N": null
+  },
+  "plus:+1": {
+   "layer": 24,
+   "norm": 29.391910552978516,
+   "median_layer_others": 24.0,
+   "median_norm_others": 32.0192985534668,
+   "L": null,
+   "N": null
+  },
+  "plus:+2": {
+   "layer": 24,
+   "norm": 32.0192985534668,
+   "median_layer_others": 24.0,
+   "median_norm_others": 31.21991729736328,
+   "L": null,
+   "N": null
+  }
+ },
+ "gpu": "6",
+ "elapsed_s": 103.03315162658691
+}

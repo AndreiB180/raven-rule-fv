@@ -1,0 +1,86 @@
+[
+ {
+  "file": "stats/p7/zero_shot_table.md, G1 (label tab:zeroshot)",
+  "caption_en": "Query-row-only baselines next to intact and shuffled-label prompts: rule-vector run, original test split, $K=2$, every item counted (not filtered by intact-context accuracy). Accuracy (\\%) with Wilson 95\\% intervals; $n=200$ per task, 177 for shuffled-label arithmetic (items with a valid shuffle). Query-row-only prompts are $[q_0]\\ [q_1]\\ [$; the $n$ column gives how many distinct query rows occur."
+ },
+ {
+  "file": "stats/p7/zero_shot_table.md, G2 (label tab:zeroshotd)",
+  "caption_en": "Per-step progression and $+k$ items of the per-$d$ run, original test split (120 items per cell; the example matrices share the query's step). For query-row-only prompts, parentheses give the number of query rows answered correctly out of those possible; under greedy decoding each query row is always right or always wrong."
+ },
+ {
+  "file": "stats/p7/zero_shot_table.md, G3 (label tab:zeroshotderived)",
+  "caption_en": "Query-row-only accuracy of the rule-vector progression items by $d$, derived from the per-$d$ run, not measured (the rule-vector run stored only overall accuracies). The derived totals match the measured ones at 7B, 14B and 32B; at 3B the total was used to choose between two sets of query rows consistent with the per-$d$ counts."
+ },
+ {
+  "file": "stats/p7/vector_params.md, table 1 (label tab:vecparams1)",
+  "caption_en": "Rule vectors of the first extraction ($k=10$). $l/L$: injection layer (0-based) over the number of layers. Norm: L2 norm of the injected vector at $\\alpha=1$. $n$ mean, $n$ CIE, $n$ sel: prompts used for the head means, the CIE and the layer choice ($100^*$: inferred, not logged; arithmetic: not logged, predicted value in parentheses). Valid: accuracy on the layer-selection prompts without a vector, at the chosen layer, and at the runner-up layer. The interval at the chosen layer is a Wilson interval and is in-sample, since the layer is the best of all layers on these prompts. Min $p$: lower bound $2^{1-\\Delta}$ on an exact sign test between the two layers, not a test result."
+ },
+ {
+  "file": "stats/p7/vector_params.md, table 2 (label tab:vecparams2)",
+  "caption_en": "Per-$d$ progression, $+k$ and pooled vectors of the second extraction ($k=10$; columns as in \\cref{tab:vecparams1}). Pooled vectors average the four per-$d$ head means and rank heads on the four CIE maps together; their layer is chosen on the union of the four validation sets. Rows marked extra are vectors used only in the held-out evaluation."
+ },
+ {
+  "file": "stats/p7/vector_params.md, tables 3 and 4 (label tab:layerreselect)",
+  "caption_en": "32B constant vectors with heads ranked by exact CIE ($k=10$ and 80) and by attribution patching ($k=80$). For every vector whose layer was chosen twice, the table gives the layer from the original selection and the layer from the $k$ sweep (60 newly drawn validation items, seed 7, not de-duplicated against the original splits), with the accuracy of each on its own selection set."
+ },
+ {
+  "file": "stats/p7/alpha_curve.md, section 3 (label tab:dose0; add the two swap_const columns first, see open_issues 9)",
+  "caption_en": "Head swap at $\\alpha=0$ (progression means, no extrapolation) against no intervention, 100 items per cell. Per-item change of $\\log(p_{\\mathrm{prog}}/p_{\\mathrm{dist3}})$ in nats, rounded to the 1/64-nat bf16 grid: median with bootstrap 95\\% interval, items moving toward each answer, and Wilcoxon signed-rank test, Holm-corrected within model over the three contexts. The no-intervention runs were batched (25 prompts) and the swap runs were not, so changes of 0.25 nats or less may be numerical; counts above that threshold are listed separately. Last two columns: the same heads given constant means against no intervention, and the progression swap against the constant-means swap (both computed one item at a time)."
+ },
+ {
+  "file": "stats/p7/alpha_curve.md, section 2 (label tab:dosectrl)",
+  "caption_en": "Transplant controls over the $\\alpha$ grid: the largest share of items given the progression answer for $\\alpha\\le4$ (the $\\alpha$ where it occurs in parentheses) and the share at $\\alpha=6$. Controls: the same heads given constant means, random heads given progression means, and a random direction with the norm of $\\fv{prog,d}$ added at its layer. The last block shows the random direction as the control for adding $\\fv{dist3}$ (share given the \\dist{} answer). $n=100$ per cell, Wilson 95\\% intervals."
+ },
+ {
+  "file": "stats/p7/transplant_clean.md, section 2 (label tab:leak)",
+  "caption_en": "Transplant rates on all items and after removing exact-matrix overlaps with the extraction data. The two reduced sets drop items whose matrix was a \\dist{} train or valid query, and items whose matrix was a \\dist{} query or example; the second set also has no overlap with the progression data, since a Latin square is never a progression matrix. Share of items with a 95\\% bootstrap interval over matrices (2{,}000 resamples); at 0\\% or 100\\%, a Wilson bound with matrices as units."
+ },
+ {
+  "file": "stats/p7/transplant_clean.md, section 3 (label tab:leakcontrast)",
+  "caption_en": "Intervention minus control on the same items, per subset: difference in points (bootstrap over matrices); number of matrices with a positive, negative or zero mean paired difference; and an exact sign test over matrices, Holm-corrected within model over 12 tests (4 contrasts $\\times$ 3 subsets). The random direction has the norm of $\\fv{prog,d}$ and is added at its layer, also where it serves as the control for adding $\\fv{dist3}$."
+ },
+ {
+  "file": "stats/p7/heldout_v2_strict.md, section (a) (label tab:v2strict)",
+  "caption_en": "Same-$d$ against pooled progression vector ($\\alpha=3$) on all held-out items and on the stricter subset whose matrix never appeared as an example during extraction (28 items, all $d=\\pm1$). Columns: accuracies, items correct with only one of the two vectors, exact sign test, and margin difference (Wilcoxon), Holm over the 8 tests of this robustness family per model. The complement (items seen as examples) and the subset-minus-complement differences are descriptive."
+ },
+ {
+  "file": "stats/p7/heldout_v2_strict.md, section (b) (label tab:kqcluster)",
+  "caption_en": "$+k$ task ($\\alpha=3$): matched-$k$ vector minus the mean of the other three $\\fv{prog,d}$. Item-level intervals as in \\cref{tab:f2b}; intervals from resampling whole $(k,q)$ queries and from resampling queries within each $k$; width ratio and design effect (one bootstrap draw per model, approximate); query-level counts of positive, negative and tied differences with exact sign tests (accuracy) and Wilcoxon tests (margin), Holm as in \\cref{tab:v2strict}."
+ },
+ {
+  "file": "stats/p7/normalized_specificity.md, sections 3 and 4c (label tab:normspec)",
+  "caption_en": "Normalized specificity $I=(\\text{own}-\\text{control})/(\\text{own}-\\text{none})$ on held-out shuffled-label items ($\\alpha=1$; 200 items per rule, the same items at every scale), in accuracy and logit margin. Controls: the best single other rule vector and F1's control, each with its own effect (control minus none). Bootstrap 95\\% intervals (2{,}000 resamples; control fixed at its full-sample choice). Bottom rows: least-squares slope per doubling of nominal size with paired bootstrap intervals (descriptive)."
+ },
+ {
+  "file": "stats/p7/reverse_transfer.md, tables 1, 2 and 3 (label tab:reverse)",
+  "caption_en": "Transfer in both directions on held-out items at $\\alpha=3$ and $\\alpha=1$: $+k$ vectors on progression items with $d=\\pm1$ (reverse), and progression vectors on $+k$ items with $k=\\pm1$ and $k=\\pm2$ (forward). The matched vector is compared with the mean of the other three transfer vectors and with the task's own vector: accuracy differences (exact sign test) and margin differences (Wilcoxon), Holm over 24 tests per model. Last block: forward minus reverse of (matched $-$ own) at $|d|=|k|=1$; two independent item sets, unpaired intervals, no multiplicity correction."
+ },
+ {
+  "file": "stats/p7/reverse_transfer.md, table 4 (label tab:reverseorig)",
+  "caption_en": "Original test split, summary accuracies only (unpaired Newcombe intervals; the other three vectors counted as $3n$ trials): reverse transfer at $|d|=1$ and $|d|=2$ and forward transfer at $|k|=2$, as matched / other three / own / none (\\%). The $d=\\pm2$ test matrices were nearly all extraction queries of the per-$d$ run, which may inflate the own-vector column; the $+k$ vectors never saw progression items."
+ },
+ {
+  "file": "stats/p7/mismatched_step.md, sections (i-a) and (i-b) (label tab:mismatchgrid)",
+  "caption_en": "Progression vectors with a mismatched step on held-out $+k$ items with shuffled labels, $\\alpha=3$ and $\\alpha=1$. Each cell gives the share of items whose top-1 answer is $q+d'$ when $\\fv{prog,d'}$ (rows) is injected into items of step $k$ (columns), with the no-vector and random-head shares and the number of items in parentheses; diagonal cells are accuracies. Only items with $q+d'$ in 1--9. *: Holm $p<0.05$ against no vector (100 exact sign tests per model)."
+ },
+ {
+  "file": "stats/p7/mismatched_step.md, section (ii) (label tab:mismatchprog)",
+  "caption_en": "Held-out progression items ($d=\\pm1$): share whose top-1 answer is $q_1+d'$ after injecting $\\fv{prog,d'}$ with $d'\\neq d$, against no vector and random heads (when $d'=-d$, $q_1+d'$ is the first query cell $q_0$). Also given: the change in the correct answer $q_1+d$ (descriptive). $p$: Holm within the 100-test family of \\cref{tab:mismatchgrid}."
+ },
+ {
+  "file": "stats/p7/swap_const_distribution.md, sections 1 and 2 (label tab:swapconst)",
+  "caption_en": "Answers when the transplant heads receive the constant means. Share of items whose top-1 answer is the progression answer $a+3d$, the \\dist{} answer $a$, the second query cell $a+2d$, the first query cell $a+d$, or another token (Wilson 95\\% intervals; 100 items from 33--35 distinct matrices per model), and the number of matrices whose majority answer falls in each class."
+ },
+ {
+  "file": "stats/p7/op_fingerprint.md, section 3 (label tab:dist3push)",
+  "caption_en": "What $\\fv{dist3}$ pushes. Held-out items solved with intact context, shuffled labels, $\\alpha=1$. Exclusive shares of the top-1 answer under $\\fv{dist3}$, no vector and random heads; each answer counts in the first matching column, from copy-last to non-digit, so the shares sum to 100\\%. Accuracy is listed separately. In-ctx is split into digits shown in the first two cells of the query matrix's context rows and digits that occur only as a third cell. Last column: share of items whose top-1 answer is the second cell of the context row that starts with $q_1$, where such a row exists (Wilson interval; bootstrap for random heads). Random heads: mean of three random 10-head vectors, not run on copy items."
+ },
+ {
+  "file": "stats/p7/op_fingerprint.md, section 1 (label tab:fingerprint)",
+  "caption_en": "Does each vector push its own operation on other rules' items? Hit rate of the vector's category (copy-last for constant and copy, step for progression, ctx-succ for \\dist{}) among items where the category is defined. Comparisons are against no vector and against random heads (the target rule's head means at the target rule's layer), with exact sign tests (family A) and Wilcoxon tests on the category margin (family B), each Holm-corrected within model. In the constant-to-copy and copy-to-constant cells copy-last is the correct answer, and on progression items ctx-succ always is."
+ },
+ {
+  "file": "stats/p7/op_fingerprint.md, sections 4a-4c (label tab:dist3visible)",
+  "caption_en": "Exploratory family S, defined after inspecting \\cref{tab:dist3push}. (a) Share of items whose top-1 answer is a visible context digit absent from the query row. (b) On copy items that offer both, preference for the looked-up digit over another visible digit. (c) Progression accuracy by where the answer appears. Exact sign tests against no vector and random heads, Holm within model."
+ }
+]

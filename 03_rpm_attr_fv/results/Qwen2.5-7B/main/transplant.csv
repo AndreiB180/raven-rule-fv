@@ -1,0 +1,51 @@
+attr,cond,alpha,n,rate_dist3,rate_prog,rate_other
+size,dist3 other attr,1.0,100,1.0,0.0,0.0
+size,dist3 other attr,2.0,100,1.0,0.0,0.0
+size,dist3 other attr,3.0,100,1.0,0.0,0.0
+size,dist3 other attr,4.0,100,1.0,0.0,0.0
+size,dist3 same attr,1.0,100,1.0,0.0,0.0
+size,dist3 same attr,2.0,100,1.0,0.0,0.0
+size,dist3 same attr,3.0,100,1.0,0.0,0.0
+size,dist3 same attr,4.0,100,1.0,0.0,0.0
+size,none,0.0,100,1.0,0.0,0.0
+size,prog other attr,1.0,100,1.0,0.0,0.0
+size,prog other attr,2.0,100,1.0,0.0,0.0
+size,prog other attr,3.0,100,0.97,0.03,0.0
+size,prog other attr,4.0,100,0.74,0.26,0.0
+size,prog same attr,1.0,100,1.0,0.0,0.0
+size,prog same attr,2.0,100,1.0,0.0,0.0
+size,prog same attr,3.0,100,0.96,0.04,0.0
+size,prog same attr,4.0,100,0.76,0.24,0.0
+size,random direction,1.0,100,1.0,0.0,0.0
+size,random direction,2.0,100,1.0,0.0,0.0
+size,random direction,3.0,100,1.0,0.0,0.0
+size,random direction,4.0,100,1.0,0.0,0.0
+size,random heads,1.0,100,1.0,0.0,0.0
+size,random heads,2.0,100,1.0,0.0,0.0
+size,random heads,3.0,100,1.0,0.0,0.0
+size,random heads,4.0,100,1.0,0.0,0.0
+color,dist3 other attr,1.0,100,1.0,0.0,0.0
+color,dist3 other attr,2.0,100,1.0,0.0,0.0
+color,dist3 other attr,3.0,100,1.0,0.0,0.0
+color,dist3 other attr,4.0,100,1.0,0.0,0.0
+color,dist3 same attr,1.0,100,1.0,0.0,0.0
+color,dist3 same attr,2.0,100,1.0,0.0,0.0
+color,dist3 same attr,3.0,100,1.0,0.0,0.0
+color,dist3 same attr,4.0,100,1.0,0.0,0.0
+color,none,0.0,100,1.0,0.0,0.0
+color,prog other attr,1.0,100,1.0,0.0,0.0
+color,prog other attr,2.0,100,1.0,0.0,0.0
+color,prog other attr,3.0,100,0.92,0.08,0.0
+color,prog other attr,4.0,100,0.85,0.15,0.0
+color,prog same attr,1.0,100,1.0,0.0,0.0
+color,prog same attr,2.0,100,1.0,0.0,0.0
+color,prog same attr,3.0,100,0.94,0.06,0.0
+color,prog same attr,4.0,100,0.84,0.16,0.0
+color,random direction,1.0,100,1.0,0.0,0.0
+color,random direction,2.0,100,1.0,0.0,0.0
+color,random direction,3.0,100,1.0,0.0,0.0
+color,random direction,4.0,100,0.99,0.01,0.0
+color,random heads,1.0,100,1.0,0.0,0.0
+color,random heads,2.0,100,1.0,0.0,0.0
+color,random heads,3.0,100,1.0,0.0,0.0
+color,random heads,4.0,100,1.0,0.0,0.0

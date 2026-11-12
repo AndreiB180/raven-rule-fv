@@ -1,0 +1,2 @@
+rule,n_cie,r_atp_vs_exact,s_per_prompt_exact,top10_overlap,top20_overlap,top40_overlap,top80_overlap
+constant,50,0.8373004622632965,60.64828732013702,0.8,0.85,0.775,0.675

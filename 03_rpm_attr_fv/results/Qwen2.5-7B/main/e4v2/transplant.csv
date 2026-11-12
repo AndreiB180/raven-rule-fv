@@ -1,0 +1,59 @@
+attr,cond,alpha,n,n_matrices,rate_dist3,rate_prog,rate_other
+size,dist3 other attr,1.0,96,24,1.0,0.0,0.0
+size,dist3 other attr,2.0,96,24,1.0,0.0,0.0
+size,dist3 other attr,3.0,96,24,1.0,0.0,0.0
+size,dist3 other attr,4.0,96,24,1.0,0.0,0.0
+size,dist3 same attr,1.0,96,24,1.0,0.0,0.0
+size,dist3 same attr,2.0,96,24,1.0,0.0,0.0
+size,dist3 same attr,3.0,96,24,1.0,0.0,0.0
+size,dist3 same attr,4.0,96,24,1.0,0.0,0.0
+size,none,0.0,96,24,1.0,0.0,0.0
+size,prog other attr,1.0,96,24,1.0,0.0,0.0
+size,prog other attr,2.0,96,24,1.0,0.0,0.0
+size,prog other attr,3.0,96,24,0.9791666666666666,0.020833333333333332,0.0
+size,prog other attr,4.0,96,24,0.8020833333333334,0.19791666666666666,0.0
+size,prog same attr,1.0,96,24,1.0,0.0,0.0
+size,prog same attr,2.0,96,24,1.0,0.0,0.0
+size,prog same attr,3.0,96,24,0.9791666666666666,0.020833333333333332,0.0
+size,prog same attr,4.0,96,24,0.8125,0.1875,0.0
+size,random direction,1.0,96,24,1.0,0.0,0.0
+size,random direction,2.0,96,24,1.0,0.0,0.0
+size,random direction,3.0,96,24,1.0,0.0,0.0
+size,random direction,4.0,96,24,1.0,0.0,0.0
+size,random direction (other attr),1.0,96,24,1.0,0.0,0.0
+size,random direction (other attr),2.0,96,24,1.0,0.0,0.0
+size,random direction (other attr),3.0,96,24,1.0,0.0,0.0
+size,random direction (other attr),4.0,96,24,0.9895833333333334,0.010416666666666666,0.0
+size,random heads,1.0,96,24,1.0,0.0,0.0
+size,random heads,2.0,96,24,1.0,0.0,0.0
+size,random heads,3.0,96,24,1.0,0.0,0.0
+size,random heads,4.0,96,24,1.0,0.0,0.0
+color,dist3 other attr,1.0,96,24,1.0,0.0,0.0
+color,dist3 other attr,2.0,96,24,1.0,0.0,0.0
+color,dist3 other attr,3.0,96,24,1.0,0.0,0.0
+color,dist3 other attr,4.0,96,24,1.0,0.0,0.0
+color,dist3 same attr,1.0,96,24,1.0,0.0,0.0
+color,dist3 same attr,2.0,96,24,1.0,0.0,0.0
+color,dist3 same attr,3.0,96,24,1.0,0.0,0.0
+color,dist3 same attr,4.0,96,24,1.0,0.0,0.0
+color,none,0.0,96,24,1.0,0.0,0.0
+color,prog other attr,1.0,96,24,1.0,0.0,0.0
+color,prog other attr,2.0,96,24,1.0,0.0,0.0
+color,prog other attr,3.0,96,24,0.96875,0.03125,0.0
+color,prog other attr,4.0,96,24,0.75,0.25,0.0
+color,prog same attr,1.0,96,24,1.0,0.0,0.0
+color,prog same attr,2.0,96,24,1.0,0.0,0.0
+color,prog same attr,3.0,96,24,0.9791666666666666,0.020833333333333332,0.0
+color,prog same attr,4.0,96,24,0.6875,0.3125,0.0
+color,random direction,1.0,96,24,1.0,0.0,0.0
+color,random direction,2.0,96,24,1.0,0.0,0.0
+color,random direction,3.0,96,24,1.0,0.0,0.0
+color,random direction,4.0,96,24,0.9895833333333334,0.0,0.010416666666666666
+color,random direction (other attr),1.0,96,24,1.0,0.0,0.0
+color,random direction (other attr),2.0,96,24,1.0,0.0,0.0
+color,random direction (other attr),3.0,96,24,1.0,0.0,0.0
+color,random direction (other attr),4.0,96,24,1.0,0.0,0.0
+color,random heads,1.0,96,24,1.0,0.0,0.0
+color,random heads,2.0,96,24,1.0,0.0,0.0
+color,random heads,3.0,96,24,1.0,0.0,0.0
+color,random heads,4.0,96,24,1.0,0.0,0.0

@@ -1,0 +1,8 @@
+{
+ "model": "/data/cogreason/models/Qwen2.5-1.5B",
+ "out": "/data/cogreason/results/04_followup_1111/Qwen2.5-1.5B/behavior",
+ "shots": "0,1,2,4",
+ "n": 200,
+ "n_amb": 100,
+ "seed": 0
+}
